@@ -1,0 +1,1055 @@
+2025-07-24 10:01:15.117 [main] INFO  xiaozhi.AdminApplication - Starting AdminApplication using Java 21.0.7 with PID 10556 (E:\2025\item\xiaozhi-esp32-server\main\manager-api\target\classes started by 60351 in E:\2025\item\xiaozhi-esp32-server)
+2025-07-24 10:01:15.126 [main] DEBUG xiaozhi.AdminApplication - Running with Spring Boot v3.4.3, Spring v6.2.3
+2025-07-24 10:01:15.127 [main] INFO  xiaozhi.AdminApplication - The following 1 profile is active: "dev"
+2025-07-24 10:01:19.930 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-07-24 10:01:19.930 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-07-24 10:01:20.070 [main] INFO  o.s.d.r.config.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 108 ms. Found 0 Redis repository interfaces.
+2025-07-24 10:01:21.071 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'shiroConfig' of type [xiaozhi.modules.security.config.ShiroConfig$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lifecycleBeanPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2025-07-24 10:01:21.201 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'oauth2Realm' of type [xiaozhi.modules.security.oauth2.Oauth2Realm] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:21.210 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'sessionManager' of type [org.apache.shiro.web.session.mgt.DefaultWebSessionManager] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:21.320 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'securityManager' of type [org.apache.shiro.web.mgt.DefaultWebSecurityManager] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:21.413 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'spring.data.redis-org.springframework.boot.autoconfigure.data.redis.RedisProperties' of type [org.springframework.boot.autoconfigure.data.redis.RedisProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:21.413 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.boot.autoconfigure.data.redis.RedisAutoConfiguration' of type [org.springframework.boot.autoconfigure.data.redis.RedisAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:21.413 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisConnectionDetails' of type [org.springframework.boot.autoconfigure.data.redis.PropertiesRedisConnectionDetails] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:21.427 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'spring.ssl-org.springframework.boot.autoconfigure.ssl.SslProperties' of type [org.springframework.boot.autoconfigure.ssl.SslProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:21.427 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.boot.autoconfigure.ssl.SslAutoConfiguration' of type [org.springframework.boot.autoconfigure.ssl.SslAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:21.433 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'fileWatcher' of type [org.springframework.boot.autoconfigure.ssl.FileWatcher] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:21.436 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'sslPropertiesSslBundleRegistrar' of type [org.springframework.boot.autoconfigure.ssl.SslPropertiesBundleRegistrar] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:21.441 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'sslBundleRegistry' of type [org.springframework.boot.ssl.DefaultSslBundleRegistry] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:21.442 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.boot.autoconfigure.data.redis.LettuceConnectionConfiguration' of type [org.springframework.boot.autoconfigure.data.redis.LettuceConnectionConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:21.726 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'lettuceClientResources' of type [io.lettuce.core.resource.DefaultClientResources] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:21.868 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisConnectionFactory' of type [org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:21.868 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisConfig' of type [xiaozhi.common.redis.RedisConfig$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:21.993 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisTemplate' of type [org.springframework.data.redis.core.RedisTemplate] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:21.993 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'resourcesUtils' of type [xiaozhi.common.utils.ResourcesUtils] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:21.993 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'redisUtils' of type [xiaozhi.common.redis.RedisUtils] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:22.003 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'sysParamsRedis' of type [xiaozhi.modules.sys.redis.SysParamsRedis] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:22.020 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.boot.autoconfigure.liquibase.LiquibaseAutoConfiguration$LiquibaseConfiguration' of type [org.springframework.boot.autoconfigure.liquibase.LiquibaseAutoConfiguration$LiquibaseConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:22.045 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'spring.liquibase-org.springframework.boot.autoconfigure.liquibase.LiquibaseProperties' of type [org.springframework.boot.autoconfigure.liquibase.LiquibaseProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:22.057 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'liquibaseConnectionDetails' of type [org.springframework.boot.autoconfigure.liquibase.LiquibaseAutoConfiguration$PropertiesLiquibaseConnectionDetails] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:22.071 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'com.alibaba.druid.spring.boot3.autoconfigure.DruidDataSourceAutoConfigure' of type [com.alibaba.druid.spring.boot3.autoconfigure.DruidDataSourceAutoConfigure$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:22.071 [main] INFO  c.a.d.s.b.a.DruidDataSourceAutoConfigure - Init DruidDataSource
+2025-07-24 10:01:22.190 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'spring.datasource-org.springframework.boot.autoconfigure.jdbc.DataSourceProperties' of type [org.springframework.boot.autoconfigure.jdbc.DataSourceProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:24.011 [main] INFO  com.alibaba.druid.pool.DruidDataSource - {dataSource-1} inited
+2025-07-24 10:01:24.011 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'dataSource' of type [com.alibaba.druid.spring.boot3.autoconfigure.DruidDataSourceWrapper] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:24.840 [main] INFO  liquibase.changelog - Reading from xiaozhi_esp32_server.DATABASECHANGELOG
+2025-07-24 10:01:24.869 [main] INFO  liquibase.executor - Changelog query completed.
+2025-07-24 10:01:25.814 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'liquibase' of type [liquibase.integration.spring.SpringLiquibase] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:25.817 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'org.springframework.boot.autoconfigure.sql.init.DataSourceInitializationConfiguration' of type [org.springframework.boot.autoconfigure.sql.init.DataSourceInitializationConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:25.826 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'spring.sql.init-org.springframework.boot.autoconfigure.sql.init.SqlInitializationProperties' of type [org.springframework.boot.autoconfigure.sql.init.SqlInitializationProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:25.863 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'dataSourceScriptDatabaseInitializer' of type [org.springframework.boot.autoconfigure.sql.init.SqlDataSourceScriptDatabaseInitializer] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:25.972 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'mybatis-plus-com.baomidou.mybatisplus.autoconfigure.MybatisPlusProperties' of type [com.baomidou.mybatisplus.autoconfigure.MybatisPlusProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:25.987 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'mybatisPlusConfig' of type [xiaozhi.common.config.MybatisPlusConfig$$SpringCGLIB$$0] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:26.016 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'mybatisPlusInterceptor' of type [com.baomidou.mybatisplus.extension.plugins.MybatisPlusInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:26.021 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'com.baomidou.mybatisplus.autoconfigure.MybatisPlusAutoConfiguration' of type [com.baomidou.mybatisplus.autoconfigure.MybatisPlusAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:26.173 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'fieldMetaObjectHandler' of type [xiaozhi.common.handler.FieldMetaObjectHandler] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:26.836 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'sqlSessionFactory' of type [org.apache.ibatis.session.defaults.DefaultSqlSessionFactory] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:26.847 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'sqlSessionTemplate' of type [org.mybatis.spring.SqlSessionTemplate] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:26.848 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'sysParamsDao' of type [org.mybatis.spring.mapper.MapperFactoryBean] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:26.853 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'sysParamsDao' of type [jdk.proxy2.$Proxy104] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:26.854 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'sysParamsServiceImpl' of type [xiaozhi.modules.sys.service.impl.SysParamsServiceImpl] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor [methodValidationPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:26.899 [main] WARN  o.s.c.s.PostProcessorRegistrationDelegate$BeanPostProcessorChecker - Bean 'authorizationAttributeSourceAdvisor' of type [org.apache.shiro.spring.security.interceptor.AuthorizationAttributeSourceAdvisor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected/applied to a currently created BeanPostProcessor []? Check the corresponding BeanPostProcessor declaration and its dependencies/advisors. If this bean does not have to be post-processed, declare it with ROLE_INFRASTRUCTURE.
+2025-07-24 10:01:28.385 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat initialized with port 8002 (http)
+2025-07-24 10:01:28.436 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2025-07-24 10:01:28.438 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.36]
+2025-07-24 10:01:28.637 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/xiaozhi] - Initializing Spring embedded WebApplicationContext
+2025-07-24 10:01:28.637 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 13278 ms
+2025-07-24 10:01:33.428 [main] DEBUG x.modules.sys.dao.SysParamsDao.getValueByCode - ==>  Preparing: select param_value from sys_params where param_code = ?
+2025-07-24 10:01:33.489 [main] DEBUG x.modules.sys.dao.SysParamsDao.getValueByCode - ==> Parameters: server.secret(String)
+2025-07-24 10:01:33.523 [main] DEBUG x.modules.sys.dao.SysParamsDao.getValueByCode - <==      Total: 1
+2025-07-24 10:01:33.614 [main] DEBUG xiaozhi.modules.sys.dao.SysParamsDao.selectList - ==>  Preparing: SELECT id,param_code,param_value,value_type,param_type,remark,updater,update_date,creator,create_date FROM sys_params WHERE (param_type = ?)
+2025-07-24 10:01:33.619 [main] DEBUG xiaozhi.modules.sys.dao.SysParamsDao.selectList - ==> Parameters: 1(Integer)
+2025-07-24 10:01:33.643 [main] DEBUG xiaozhi.modules.sys.dao.SysParamsDao.selectList - <==      Total: 33
+2025-07-24 10:01:33.810 [main] DEBUG x.modules.agent.dao.AgentTemplateDao.selectList - ==>  Preparing: SELECT id,agent_code,agent_name,asr_model_id,vad_model_id,llm_model_id,vllm_model_id,tts_model_id,tts_voice_id,mem_model_id,intent_model_id,chat_history_conf,system_prompt,summary_memory,lang_code,language,sort,creator,created_at,updater,updated_at FROM ai_agent_template ORDER BY sort ASC LIMIT 1
+2025-07-24 10:01:33.812 [main] DEBUG x.modules.agent.dao.AgentTemplateDao.selectList - ==> Parameters: 
+2025-07-24 10:01:33.837 [main] DEBUG x.modules.agent.dao.AgentTemplateDao.selectList - <==      Total: 1
+2025-07-24 10:01:33.847 [main] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==>  Preparing: SELECT id,model_type,model_code,model_name,is_default,is_enabled,config_json,doc_link,remark,sort,updater,update_date,creator,create_date FROM ai_model_config WHERE id=?
+2025-07-24 10:01:33.849 [main] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==> Parameters: VAD_SileroVAD(String)
+2025-07-24 10:01:33.931 [main] DEBUG x.modules.model.dao.ModelConfigDao.selectById - <==      Total: 1
+2025-07-24 10:01:33.996 [main] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==>  Preparing: SELECT id,model_type,model_code,model_name,is_default,is_enabled,config_json,doc_link,remark,sort,updater,update_date,creator,create_date FROM ai_model_config WHERE id=?
+2025-07-24 10:01:33.997 [main] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==> Parameters: ASR_FunASR(String)
+2025-07-24 10:01:34.001 [main] DEBUG x.modules.model.dao.ModelConfigDao.selectById - <==      Total: 1
+2025-07-24 10:01:37.093 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8002 (http) with context path '/xiaozhi'
+2025-07-24 10:01:37.110 [main] INFO  xiaozhi.AdminApplication - Started AdminApplication in 23.706 seconds (process running for 25.075)
+2025-07-24 10:06:39.089 [http-nio-8002-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/xiaozhi] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-07-24 10:06:39.089 [http-nio-8002-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-07-24 10:06:39.095 [http-nio-8002-exec-1] INFO  org.springframework.web.servlet.DispatcherServlet - Completed initialization in 5 ms
+2025-07-24 10:06:41.564 [http-nio-8002-exec-23] INFO  org.springdoc.api.AbstractOpenApiResource - Init duration for springdoc-openapi is: 1720 ms
+2025-07-24 10:17:16.726 [http-nio-8002-exec-30] DEBUG x.modules.sys.dao.SysParamsDao.getValueByCode - ==>  Preparing: select param_value from sys_params where param_code = ?
+2025-07-24 10:17:16.732 [http-nio-8002-exec-30] DEBUG x.modules.sys.dao.SysParamsDao.getValueByCode - ==> Parameters: server.enable_mobile_register(String)
+2025-07-24 10:17:16.735 [http-nio-8002-exec-30] DEBUG x.modules.sys.dao.SysParamsDao.getValueByCode - <==      Total: 1
+2025-07-24 10:17:16.742 [http-nio-8002-exec-30] DEBUG x.modules.sys.dao.SysParamsDao.getValueByCode - ==>  Preparing: select param_value from sys_params where param_code = ?
+2025-07-24 10:17:16.742 [http-nio-8002-exec-30] DEBUG x.modules.sys.dao.SysParamsDao.getValueByCode - ==> Parameters: server.allow_user_register(String)
+2025-07-24 10:17:16.744 [http-nio-8002-exec-30] DEBUG x.modules.sys.dao.SysParamsDao.getValueByCode - <==      Total: 1
+2025-07-24 10:17:16.751 [http-nio-8002-exec-30] DEBUG x.modules.sys.dao.SysDictDataDao.getDictDataByType - ==>  Preparing: SELECT d.dict_label AS `name`, d.dict_value AS `key` FROM sys_dict_data d LEFT JOIN sys_dict_type t ON d.dict_type_id = t.id WHERE t.dict_type = ? ORDER BY d.sort ASC
+2025-07-24 10:17:16.752 [http-nio-8002-exec-30] DEBUG x.modules.sys.dao.SysDictDataDao.getDictDataByType - ==> Parameters: MOBILE_AREA(String)
+2025-07-24 10:17:16.759 [http-nio-8002-exec-30] DEBUG x.modules.sys.dao.SysDictDataDao.getDictDataByType - <==      Total: 38
+2025-07-24 10:17:16.767 [http-nio-8002-exec-30] DEBUG x.modules.sys.dao.SysParamsDao.getValueByCode - ==>  Preparing: select param_value from sys_params where param_code = ?
+2025-07-24 10:17:16.769 [http-nio-8002-exec-30] DEBUG x.modules.sys.dao.SysParamsDao.getValueByCode - ==> Parameters: server.beian_icp_num(String)
+2025-07-24 10:17:16.771 [http-nio-8002-exec-30] DEBUG x.modules.sys.dao.SysParamsDao.getValueByCode - <==      Total: 1
+2025-07-24 10:17:16.774 [http-nio-8002-exec-30] DEBUG x.modules.sys.dao.SysParamsDao.getValueByCode - ==>  Preparing: select param_value from sys_params where param_code = ?
+2025-07-24 10:17:16.775 [http-nio-8002-exec-30] DEBUG x.modules.sys.dao.SysParamsDao.getValueByCode - ==> Parameters: server.beian_ga_num(String)
+2025-07-24 10:17:16.776 [http-nio-8002-exec-30] DEBUG x.modules.sys.dao.SysParamsDao.getValueByCode - <==      Total: 1
+2025-07-24 10:17:16.780 [http-nio-8002-exec-30] DEBUG x.modules.sys.dao.SysParamsDao.getValueByCode - ==>  Preparing: select param_value from sys_params where param_code = ?
+2025-07-24 10:17:16.780 [http-nio-8002-exec-30] DEBUG x.modules.sys.dao.SysParamsDao.getValueByCode - ==> Parameters: server.name(String)
+2025-07-24 10:17:16.782 [http-nio-8002-exec-30] DEBUG x.modules.sys.dao.SysParamsDao.getValueByCode - <==      Total: 1
+2025-07-24 10:17:30.812 [http-nio-8002-exec-8] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:17:30.814 [http-nio-8002-exec-8] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 4f5d24dc86c20f50acbb2ebce965cba4(String)
+2025-07-24 10:17:30.814 [http-nio-8002-exec-3] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:17:30.815 [http-nio-8002-exec-3] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 4f5d24dc86c20f50acbb2ebce965cba4(String)
+2025-07-24 10:17:30.817 [http-nio-8002-exec-8] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:17:30.818 [http-nio-8002-exec-3] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:17:46.104 [http-nio-8002-exec-14] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectList - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE (username = ?)
+2025-07-24 10:17:46.110 [http-nio-8002-exec-14] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectList - ==> Parameters: qinyu(String)
+2025-07-24 10:17:46.110 [http-nio-8002-exec-14] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectList - <==      Total: 1
+2025-07-24 10:17:46.213 [http-nio-8002-exec-14] DEBUG x.modules.security.dao.SysUserTokenDao.getByUserId - ==>  Preparing: select * from sys_user_token where user_id = ?
+2025-07-24 10:17:46.219 [http-nio-8002-exec-14] DEBUG x.modules.security.dao.SysUserTokenDao.getByUserId - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:17:46.219 [http-nio-8002-exec-14] DEBUG x.modules.security.dao.SysUserTokenDao.getByUserId - <==      Total: 1
+2025-07-24 10:17:46.322 [http-nio-8002-exec-14] DEBUG x.modules.security.dao.SysUserTokenDao.updateById - ==>  Preparing: UPDATE sys_user_token SET user_id=?, token=?, expire_date=?, update_date=?, create_date=? WHERE id=?
+2025-07-24 10:17:46.322 [http-nio-8002-exec-14] DEBUG x.modules.security.dao.SysUserTokenDao.updateById - ==> Parameters: 1941503698669760514(Long), 40b4842ea4b5da67a90717b03f0186d7(String), 2025-07-24 22:17:46.213(Timestamp), 2025-07-24 10:17:46.213(Timestamp), 2025-07-05 23:25:45.0(Timestamp), 1941503770132312065(Long)
+2025-07-24 10:17:46.353 [http-nio-8002-exec-14] DEBUG x.modules.security.dao.SysUserTokenDao.updateById - <==    Updates: 1
+2025-07-24 10:17:46.408 [http-nio-8002-exec-15] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:17:46.408 [http-nio-8002-exec-15] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:17:46.414 [http-nio-8002-exec-15] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:17:46.416 [http-nio-8002-exec-15] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:17:46.419 [http-nio-8002-exec-15] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:17:46.419 [http-nio-8002-exec-15] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:17:46.716 [http-nio-8002-exec-16] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:17:46.716 [http-nio-8002-exec-16] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:17:46.716 [http-nio-8002-exec-16] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:17:46.724 [http-nio-8002-exec-16] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:17:46.725 [http-nio-8002-exec-16] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:17:46.727 [http-nio-8002-exec-16] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:17:46.731 [http-nio-8002-exec-16] DEBUG xiaozhi.modules.agent.dao.AgentDao.selectList - ==>  Preparing: SELECT id,user_id,agent_code,agent_name,asr_model_id,vad_model_id,llm_model_id,vllm_model_id,tts_model_id,tts_voice_id,mem_model_id,intent_model_id,chat_history_conf,system_prompt,summary_memory,lang_code,language,sort,creator,created_at,updater,updated_at FROM ai_agent WHERE (user_id = ?)
+2025-07-24 10:17:46.731 [http-nio-8002-exec-16] DEBUG xiaozhi.modules.agent.dao.AgentDao.selectList - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:17:46.743 [http-nio-8002-exec-16] DEBUG xiaozhi.modules.agent.dao.AgentDao.selectList - <==      Total: 1
+2025-07-24 10:17:46.743 [http-nio-8002-exec-16] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==>  Preparing: SELECT id,model_type,model_code,model_name,is_default,is_enabled,config_json,doc_link,remark,sort,updater,update_date,creator,create_date FROM ai_model_config WHERE id=?
+2025-07-24 10:17:46.743 [http-nio-8002-exec-16] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==> Parameters: TTS_EdgeTTS(String)
+2025-07-24 10:17:46.753 [http-nio-8002-exec-16] DEBUG x.modules.model.dao.ModelConfigDao.selectById - <==      Total: 1
+2025-07-24 10:17:46.759 [http-nio-8002-exec-16] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==>  Preparing: SELECT id,model_type,model_code,model_name,is_default,is_enabled,config_json,doc_link,remark,sort,updater,update_date,creator,create_date FROM ai_model_config WHERE id=?
+2025-07-24 10:17:46.759 [http-nio-8002-exec-16] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==> Parameters: LLM_ChatGLMLLM(String)
+2025-07-24 10:17:46.765 [http-nio-8002-exec-16] DEBUG x.modules.model.dao.ModelConfigDao.selectById - <==      Total: 1
+2025-07-24 10:17:46.770 [http-nio-8002-exec-16] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==>  Preparing: SELECT id,model_type,model_code,model_name,is_default,is_enabled,config_json,doc_link,remark,sort,updater,update_date,creator,create_date FROM ai_model_config WHERE id=?
+2025-07-24 10:17:46.773 [http-nio-8002-exec-16] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==> Parameters: VLLM_ChatGLMVLLM(String)
+2025-07-24 10:17:46.777 [http-nio-8002-exec-16] DEBUG x.modules.model.dao.ModelConfigDao.selectById - <==      Total: 1
+2025-07-24 10:17:46.785 [http-nio-8002-exec-16] DEBUG xiaozhi.modules.timbre.dao.TimbreDao.selectById - ==>  Preparing: SELECT id,languages,name,remark,sort,tts_model_id,tts_voice,voice_demo,updater,update_date,creator,create_date FROM ai_tts_voice WHERE id=?
+2025-07-24 10:17:46.785 [http-nio-8002-exec-16] DEBUG xiaozhi.modules.timbre.dao.TimbreDao.selectById - ==> Parameters: TTS_EdgeTTS0001(String)
+2025-07-24 10:17:46.788 [http-nio-8002-exec-16] DEBUG xiaozhi.modules.timbre.dao.TimbreDao.selectById - <==      Total: 1
+2025-07-24 10:17:46.795 [http-nio-8002-exec-16] DEBUG x.m.d.dao.DeviceDao.getAllLastConnectedAtByAgentId - ==>  Preparing: SELECT last_connected_at FROM ai_device WHERE agent_id = ? order by last_connected_at desc limit 0,1
+2025-07-24 10:17:46.795 [http-nio-8002-exec-16] DEBUG x.m.d.dao.DeviceDao.getAllLastConnectedAtByAgentId - ==> Parameters: a247c954c7f84e2b82130c2057f40688(String)
+2025-07-24 10:17:46.800 [http-nio-8002-exec-16] DEBUG x.m.d.dao.DeviceDao.getAllLastConnectedAtByAgentId - <==      Total: 0
+2025-07-24 10:17:46.803 [http-nio-8002-exec-16] DEBUG x.m.agent.dao.AgentDao.getDeviceCountByAgentId - ==>  Preparing: SELECT COUNT(*) FROM ai_device WHERE agent_id = ?
+2025-07-24 10:17:46.806 [http-nio-8002-exec-16] DEBUG x.m.agent.dao.AgentDao.getDeviceCountByAgentId - ==> Parameters: a247c954c7f84e2b82130c2057f40688(String)
+2025-07-24 10:17:46.807 [http-nio-8002-exec-16] DEBUG x.m.agent.dao.AgentDao.getDeviceCountByAgentId - <==      Total: 1
+2025-07-24 10:17:51.630 [http-nio-8002-exec-20] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:17:51.630 [http-nio-8002-exec-18] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:17:51.634 [http-nio-8002-exec-20] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:17:51.634 [http-nio-8002-exec-18] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:17:51.634 [http-nio-8002-exec-11] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:17:51.635 [http-nio-8002-exec-11] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:17:51.636 [http-nio-8002-exec-18] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:17:51.636 [http-nio-8002-exec-20] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:17:51.636 [http-nio-8002-exec-11] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:17:51.636 [http-nio-8002-exec-18] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:17:51.636 [http-nio-8002-exec-20] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:17:51.636 [http-nio-8002-exec-11] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:17:51.636 [http-nio-8002-exec-18] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:17:51.636 [http-nio-8002-exec-20] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:17:51.636 [http-nio-8002-exec-11] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:17:51.636 [http-nio-8002-exec-20] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:17:51.636 [http-nio-8002-exec-18] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:17:51.636 [http-nio-8002-exec-11] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:17:51.642 [http-nio-8002-exec-18] DEBUG x.modules.sys.dao.SysDictDataDao.getDictDataByType - ==>  Preparing: SELECT d.dict_label AS `name`, d.dict_value AS `key` FROM sys_dict_data d LEFT JOIN sys_dict_type t ON d.dict_type_id = t.id WHERE t.dict_type = ? ORDER BY d.sort ASC
+2025-07-24 10:17:51.642 [http-nio-8002-exec-20] DEBUG xiaozhi.modules.device.dao.DeviceDao.selectList - ==>  Preparing: SELECT id,user_id,mac_address,last_connected_at,auto_update,board,alias,agent_id,app_version,sort,updater,update_date,creator,create_date FROM ai_device WHERE (user_id = ? AND agent_id = ?)
+2025-07-24 10:17:51.645 [http-nio-8002-exec-18] DEBUG x.modules.sys.dao.SysDictDataDao.getDictDataByType - ==> Parameters: FIRMWARE_TYPE(String)
+2025-07-24 10:17:51.645 [http-nio-8002-exec-20] DEBUG xiaozhi.modules.device.dao.DeviceDao.selectList - ==> Parameters: 1941503698669760514(Long), a247c954c7f84e2b82130c2057f40688(String)
+2025-07-24 10:17:51.648 [http-nio-8002-exec-20] DEBUG xiaozhi.modules.device.dao.DeviceDao.selectList - <==      Total: 0
+2025-07-24 10:17:51.652 [http-nio-8002-exec-18] DEBUG x.modules.sys.dao.SysDictDataDao.getDictDataByType - <==      Total: 54
+2025-07-24 10:17:56.670 [http-nio-8002-exec-5] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:17:56.674 [http-nio-8002-exec-5] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:17:56.674 [http-nio-8002-exec-21] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:17:56.674 [http-nio-8002-exec-21] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:17:56.674 [http-nio-8002-exec-21] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:17:56.674 [http-nio-8002-exec-5] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:17:56.678 [http-nio-8002-exec-21] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:17:56.678 [http-nio-8002-exec-5] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:17:56.679 [http-nio-8002-exec-21] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:17:56.679 [http-nio-8002-exec-5] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:17:56.679 [http-nio-8002-exec-5] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:17:56.679 [http-nio-8002-exec-21] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:17:56.685 [http-nio-8002-exec-21] DEBUG xiaozhi.modules.agent.dao.AgentDao.selectList - ==>  Preparing: SELECT id,user_id,agent_code,agent_name,asr_model_id,vad_model_id,llm_model_id,vllm_model_id,tts_model_id,tts_voice_id,mem_model_id,intent_model_id,chat_history_conf,system_prompt,summary_memory,lang_code,language,sort,creator,created_at,updater,updated_at FROM ai_agent WHERE (user_id = ?)
+2025-07-24 10:17:56.685 [http-nio-8002-exec-21] DEBUG xiaozhi.modules.agent.dao.AgentDao.selectList - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:17:56.691 [http-nio-8002-exec-21] DEBUG xiaozhi.modules.agent.dao.AgentDao.selectList - <==      Total: 1
+2025-07-24 10:17:56.699 [http-nio-8002-exec-21] DEBUG x.m.d.dao.DeviceDao.getAllLastConnectedAtByAgentId - ==>  Preparing: SELECT last_connected_at FROM ai_device WHERE agent_id = ? order by last_connected_at desc limit 0,1
+2025-07-24 10:17:56.699 [http-nio-8002-exec-21] DEBUG x.m.d.dao.DeviceDao.getAllLastConnectedAtByAgentId - ==> Parameters: a247c954c7f84e2b82130c2057f40688(String)
+2025-07-24 10:17:56.699 [http-nio-8002-exec-21] DEBUG x.m.d.dao.DeviceDao.getAllLastConnectedAtByAgentId - <==      Total: 0
+2025-07-24 10:18:04.777 [http-nio-8002-exec-22] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:18:04.777 [http-nio-8002-exec-22] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:18:04.780 [http-nio-8002-exec-22] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:18:04.782 [http-nio-8002-exec-22] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:18:04.783 [http-nio-8002-exec-22] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:18:04.785 [http-nio-8002-exec-22] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:18:04.821 [http-nio-8002-exec-22] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM ai_model_config WHERE (model_type = ?)
+2025-07-24 10:18:04.823 [http-nio-8002-exec-22] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==> Parameters: llm(String)
+2025-07-24 10:18:04.825 [http-nio-8002-exec-22] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - <==      Total: 1
+2025-07-24 10:18:04.859 [http-nio-8002-exec-22] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==>  Preparing: SELECT id, model_type, model_code, model_name, is_default, is_enabled, config_json, doc_link, remark, sort, updater, update_date, creator, create_date FROM ai_model_config WHERE (model_type = ?) ORDER BY sort ASC LIMIT ?
+2025-07-24 10:18:04.860 [http-nio-8002-exec-22] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==> Parameters: llm(String), 10(Long)
+2025-07-24 10:18:04.877 [http-nio-8002-exec-22] DEBUG x.modules.model.dao.ModelConfigDao.selectList - <==      Total: 10
+2025-07-24 10:18:05.094 [http-nio-8002-exec-23] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:18:05.095 [http-nio-8002-exec-23] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:18:05.100 [http-nio-8002-exec-23] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:18:05.102 [http-nio-8002-exec-23] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:18:05.102 [http-nio-8002-exec-23] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:18:05.107 [http-nio-8002-exec-23] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:18:29.352 [http-nio-8002-exec-27] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:18:29.352 [http-nio-8002-exec-28] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:18:29.353 [http-nio-8002-exec-27] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:18:29.353 [http-nio-8002-exec-28] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:18:29.356 [http-nio-8002-exec-28] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:18:29.356 [http-nio-8002-exec-27] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:18:29.358 [http-nio-8002-exec-28] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:18:29.358 [http-nio-8002-exec-27] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:18:29.358 [http-nio-8002-exec-28] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:18:29.359 [http-nio-8002-exec-27] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:18:29.361 [http-nio-8002-exec-28] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:18:29.361 [http-nio-8002-exec-27] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:18:29.365 [http-nio-8002-exec-27] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==>  Preparing: SELECT id,model_type,model_code,model_name,is_default,is_enabled,config_json,doc_link,remark,sort,updater,update_date,creator,create_date FROM ai_model_config WHERE id=?
+2025-07-24 10:18:29.366 [http-nio-8002-exec-28] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==>  Preparing: SELECT id,model_type,provider_code,name,fields,sort,creator,create_date,updater,update_date FROM ai_model_provider WHERE (model_type = ?)
+2025-07-24 10:18:29.367 [http-nio-8002-exec-27] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==> Parameters: LLM_AliLLM(String)
+2025-07-24 10:18:29.367 [http-nio-8002-exec-28] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==> Parameters: llm(String)
+2025-07-24 10:18:29.367 [http-nio-8002-exec-27] DEBUG x.modules.model.dao.ModelConfigDao.selectById - <==      Total: 1
+2025-07-24 10:18:29.367 [http-nio-8002-exec-28] DEBUG x.modules.model.dao.ModelProviderDao.selectList - <==      Total: 8
+2025-07-24 10:18:29.602 [http-nio-8002-exec-24] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:18:29.602 [http-nio-8002-exec-24] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:18:29.602 [http-nio-8002-exec-24] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:18:29.602 [http-nio-8002-exec-24] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:18:29.602 [http-nio-8002-exec-24] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:18:29.602 [http-nio-8002-exec-24] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:18:29.618 [http-nio-8002-exec-24] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==>  Preparing: SELECT id,model_type,provider_code,name,fields,sort,creator,create_date,updater,update_date FROM ai_model_provider WHERE (model_type = ?)
+2025-07-24 10:18:29.618 [http-nio-8002-exec-24] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==> Parameters: llm(String)
+2025-07-24 10:18:29.620 [http-nio-8002-exec-24] DEBUG x.modules.model.dao.ModelProviderDao.selectList - <==      Total: 8
+2025-07-24 10:18:54.533 [http-nio-8002-exec-25] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:18:54.535 [http-nio-8002-exec-25] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:18:54.537 [http-nio-8002-exec-25] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:18:54.538 [http-nio-8002-exec-25] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:18:54.540 [http-nio-8002-exec-25] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:18:54.542 [http-nio-8002-exec-25] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:18:54.547 [http-nio-8002-exec-25] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==>  Preparing: SELECT id,model_type,model_code,model_name,is_default,is_enabled,config_json,doc_link,remark,sort,updater,update_date,creator,create_date FROM ai_model_config WHERE id=?
+2025-07-24 10:18:54.547 [http-nio-8002-exec-25] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==> Parameters: LLM_ChatGLMLLM(String)
+2025-07-24 10:18:54.550 [http-nio-8002-exec-25] DEBUG x.modules.model.dao.ModelConfigDao.selectById - <==      Total: 1
+2025-07-24 10:20:04.096 [http-nio-8002-exec-29] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:20:04.098 [http-nio-8002-exec-29] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:20:04.102 [http-nio-8002-exec-29] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:20:04.103 [http-nio-8002-exec-29] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:20:04.104 [http-nio-8002-exec-29] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:20:04.106 [http-nio-8002-exec-29] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:20:04.113 [http-nio-8002-exec-29] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==>  Preparing: SELECT id,model_type,model_code,model_name,is_default,is_enabled,config_json,doc_link,remark,sort,updater,update_date,creator,create_date FROM ai_model_config WHERE id=?
+2025-07-24 10:20:04.114 [http-nio-8002-exec-29] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==> Parameters: LLM_DifyLLM(String)
+2025-07-24 10:20:04.117 [http-nio-8002-exec-29] DEBUG x.modules.model.dao.ModelConfigDao.selectById - <==      Total: 1
+2025-07-24 10:21:11.942 [http-nio-8002-exec-30] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:21:11.945 [http-nio-8002-exec-30] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:21:11.949 [http-nio-8002-exec-30] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:21:11.951 [http-nio-8002-exec-30] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:21:11.952 [http-nio-8002-exec-30] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:21:11.957 [http-nio-8002-exec-30] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:21:11.962 [http-nio-8002-exec-30] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==>  Preparing: SELECT id,model_type,model_code,model_name,is_default,is_enabled,config_json,doc_link,remark,sort,updater,update_date,creator,create_date FROM ai_model_config WHERE id=?
+2025-07-24 10:21:11.963 [http-nio-8002-exec-30] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==> Parameters: LLM_AliLLM(String)
+2025-07-24 10:21:11.967 [http-nio-8002-exec-30] DEBUG x.modules.model.dao.ModelConfigDao.selectById - <==      Total: 1
+2025-07-24 10:21:41.634 [http-nio-8002-exec-2] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:21:41.635 [http-nio-8002-exec-2] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:21:41.639 [http-nio-8002-exec-2] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:21:41.640 [http-nio-8002-exec-2] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:21:41.641 [http-nio-8002-exec-2] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:21:41.643 [http-nio-8002-exec-2] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:21:41.647 [http-nio-8002-exec-2] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==>  Preparing: SELECT id,model_type,model_code,model_name,is_default,is_enabled,config_json,doc_link,remark,sort,updater,update_date,creator,create_date FROM ai_model_config WHERE id=?
+2025-07-24 10:21:41.647 [http-nio-8002-exec-2] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==> Parameters: LLM_AliLLM(String)
+2025-07-24 10:21:41.650 [http-nio-8002-exec-2] DEBUG x.modules.model.dao.ModelConfigDao.selectById - <==      Total: 1
+2025-07-24 10:21:49.690 [http-nio-8002-exec-1] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:21:49.691 [http-nio-8002-exec-1] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:21:49.694 [http-nio-8002-exec-1] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:21:49.696 [http-nio-8002-exec-1] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:21:49.696 [http-nio-8002-exec-1] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:21:49.700 [http-nio-8002-exec-1] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:21:49.704 [http-nio-8002-exec-1] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==>  Preparing: SELECT id,model_type,model_code,model_name,is_default,is_enabled,config_json,doc_link,remark,sort,updater,update_date,creator,create_date FROM ai_model_config WHERE id=?
+2025-07-24 10:21:49.704 [http-nio-8002-exec-1] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==> Parameters: LLM_OllamaLLM(String)
+2025-07-24 10:21:49.707 [http-nio-8002-exec-1] DEBUG x.modules.model.dao.ModelConfigDao.selectById - <==      Total: 1
+2025-07-24 10:23:26.378 [http-nio-8002-exec-6] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:23:26.378 [http-nio-8002-exec-7] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:23:26.380 [http-nio-8002-exec-6] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:23:26.380 [http-nio-8002-exec-7] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:23:26.384 [http-nio-8002-exec-6] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:23:26.384 [http-nio-8002-exec-7] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:23:26.384 [http-nio-8002-exec-7] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:23:26.384 [http-nio-8002-exec-6] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:23:26.387 [http-nio-8002-exec-7] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:23:26.387 [http-nio-8002-exec-6] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:23:26.390 [http-nio-8002-exec-7] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:23:26.390 [http-nio-8002-exec-6] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:23:26.392 [http-nio-8002-exec-7] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==>  Preparing: SELECT id,model_type,provider_code,name,fields,sort,creator,create_date,updater,update_date FROM ai_model_provider WHERE (model_type = ?)
+2025-07-24 10:23:26.392 [http-nio-8002-exec-7] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==> Parameters: vllm(String)
+2025-07-24 10:23:26.396 [http-nio-8002-exec-7] DEBUG x.modules.model.dao.ModelProviderDao.selectList - <==      Total: 1
+2025-07-24 10:23:26.402 [http-nio-8002-exec-6] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM ai_model_config WHERE (model_type = ?)
+2025-07-24 10:23:26.404 [http-nio-8002-exec-6] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==> Parameters: vllm(String)
+2025-07-24 10:23:26.409 [http-nio-8002-exec-6] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - <==      Total: 1
+2025-07-24 10:23:26.418 [http-nio-8002-exec-6] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==>  Preparing: SELECT id, model_type, model_code, model_name, is_default, is_enabled, config_json, doc_link, remark, sort, updater, update_date, creator, create_date FROM ai_model_config WHERE (model_type = ?) ORDER BY sort ASC LIMIT ?
+2025-07-24 10:23:26.419 [http-nio-8002-exec-6] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==> Parameters: vllm(String), 10(Long)
+2025-07-24 10:23:26.422 [http-nio-8002-exec-6] DEBUG x.modules.model.dao.ModelConfigDao.selectList - <==      Total: 2
+2025-07-24 10:23:27.898 [http-nio-8002-exec-4] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:23:27.899 [http-nio-8002-exec-4] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:23:27.902 [http-nio-8002-exec-4] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:23:27.902 [http-nio-8002-exec-4] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:23:27.902 [http-nio-8002-exec-4] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:23:27.907 [http-nio-8002-exec-4] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:23:27.916 [http-nio-8002-exec-4] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM ai_model_config WHERE (model_type = ?)
+2025-07-24 10:23:27.919 [http-nio-8002-exec-4] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==> Parameters: asr(String)
+2025-07-24 10:23:27.922 [http-nio-8002-exec-4] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - <==      Total: 1
+2025-07-24 10:23:27.926 [http-nio-8002-exec-4] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==>  Preparing: SELECT id, model_type, model_code, model_name, is_default, is_enabled, config_json, doc_link, remark, sort, updater, update_date, creator, create_date FROM ai_model_config WHERE (model_type = ?) ORDER BY sort ASC LIMIT ?
+2025-07-24 10:23:27.929 [http-nio-8002-exec-4] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==> Parameters: asr(String), 10(Long)
+2025-07-24 10:23:27.937 [http-nio-8002-exec-4] DEBUG x.modules.model.dao.ModelConfigDao.selectList - <==      Total: 8
+2025-07-24 10:23:28.200 [http-nio-8002-exec-3] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:23:28.200 [http-nio-8002-exec-3] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:23:28.206 [http-nio-8002-exec-3] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:23:28.208 [http-nio-8002-exec-3] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:23:28.209 [http-nio-8002-exec-3] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:23:28.212 [http-nio-8002-exec-3] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:23:28.216 [http-nio-8002-exec-3] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==>  Preparing: SELECT id,model_type,provider_code,name,fields,sort,creator,create_date,updater,update_date FROM ai_model_provider WHERE (model_type = ?)
+2025-07-24 10:23:28.217 [http-nio-8002-exec-3] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==> Parameters: asr(String)
+2025-07-24 10:23:28.221 [http-nio-8002-exec-3] DEBUG x.modules.model.dao.ModelProviderDao.selectList - <==      Total: 8
+2025-07-24 10:23:29.595 [http-nio-8002-exec-8] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:23:29.595 [http-nio-8002-exec-8] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:23:29.597 [http-nio-8002-exec-10] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:23:29.597 [http-nio-8002-exec-10] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:23:29.597 [http-nio-8002-exec-8] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:23:29.601 [http-nio-8002-exec-10] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:23:29.601 [http-nio-8002-exec-8] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:23:29.601 [http-nio-8002-exec-10] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:23:29.601 [http-nio-8002-exec-8] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:23:29.601 [http-nio-8002-exec-10] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:23:29.605 [http-nio-8002-exec-10] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:23:29.605 [http-nio-8002-exec-8] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:23:29.609 [http-nio-8002-exec-10] DEBUG xiaozhi.modules.agent.dao.AgentDao.selectList - ==>  Preparing: SELECT id,user_id,agent_code,agent_name,asr_model_id,vad_model_id,llm_model_id,vllm_model_id,tts_model_id,tts_voice_id,mem_model_id,intent_model_id,chat_history_conf,system_prompt,summary_memory,lang_code,language,sort,creator,created_at,updater,updated_at FROM ai_agent WHERE (user_id = ?)
+2025-07-24 10:23:29.612 [http-nio-8002-exec-10] DEBUG xiaozhi.modules.agent.dao.AgentDao.selectList - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:23:29.614 [http-nio-8002-exec-10] DEBUG xiaozhi.modules.agent.dao.AgentDao.selectList - <==      Total: 1
+2025-07-24 10:23:29.624 [http-nio-8002-exec-10] DEBUG x.m.d.dao.DeviceDao.getAllLastConnectedAtByAgentId - ==>  Preparing: SELECT last_connected_at FROM ai_device WHERE agent_id = ? order by last_connected_at desc limit 0,1
+2025-07-24 10:23:29.625 [http-nio-8002-exec-10] DEBUG x.m.d.dao.DeviceDao.getAllLastConnectedAtByAgentId - ==> Parameters: a247c954c7f84e2b82130c2057f40688(String)
+2025-07-24 10:23:29.626 [http-nio-8002-exec-10] DEBUG x.m.d.dao.DeviceDao.getAllLastConnectedAtByAgentId - <==      Total: 0
+2025-07-24 10:23:29.626 [http-nio-8002-exec-10] DEBUG x.m.agent.dao.AgentDao.getDeviceCountByAgentId - ==>  Preparing: SELECT COUNT(*) FROM ai_device WHERE agent_id = ?
+2025-07-24 10:23:29.626 [http-nio-8002-exec-10] DEBUG x.m.agent.dao.AgentDao.getDeviceCountByAgentId - ==> Parameters: a247c954c7f84e2b82130c2057f40688(String)
+2025-07-24 10:23:29.630 [http-nio-8002-exec-10] DEBUG x.m.agent.dao.AgentDao.getDeviceCountByAgentId - <==      Total: 1
+2025-07-24 10:23:42.530 [http-nio-8002-exec-12] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:23:42.531 [http-nio-8002-exec-12] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:23:42.533 [http-nio-8002-exec-12] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:23:42.534 [http-nio-8002-exec-12] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:23:42.535 [http-nio-8002-exec-12] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:23:42.537 [http-nio-8002-exec-12] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:23:42.542 [http-nio-8002-exec-12] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM ai_model_config WHERE (model_type = ?)
+2025-07-24 10:23:42.542 [http-nio-8002-exec-12] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==> Parameters: llm(String)
+2025-07-24 10:23:42.546 [http-nio-8002-exec-12] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - <==      Total: 1
+2025-07-24 10:23:42.552 [http-nio-8002-exec-12] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==>  Preparing: SELECT id, model_type, model_code, model_name, is_default, is_enabled, config_json, doc_link, remark, sort, updater, update_date, creator, create_date FROM ai_model_config WHERE (model_type = ?) ORDER BY sort ASC LIMIT ?
+2025-07-24 10:23:42.552 [http-nio-8002-exec-12] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==> Parameters: llm(String), 10(Long)
+2025-07-24 10:23:42.558 [http-nio-8002-exec-12] DEBUG x.modules.model.dao.ModelConfigDao.selectList - <==      Total: 10
+2025-07-24 10:23:42.842 [http-nio-8002-exec-13] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:23:42.842 [http-nio-8002-exec-13] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:23:42.847 [http-nio-8002-exec-13] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:23:42.850 [http-nio-8002-exec-13] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:23:42.850 [http-nio-8002-exec-13] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:23:42.853 [http-nio-8002-exec-13] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:23:44.034 [http-nio-8002-exec-15] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:23:44.035 [http-nio-8002-exec-15] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:23:44.037 [http-nio-8002-exec-15] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:23:44.038 [http-nio-8002-exec-15] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:23:44.039 [http-nio-8002-exec-15] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:23:44.041 [http-nio-8002-exec-15] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:23:44.152 [http-nio-8002-exec-15] DEBUG x.modules.sys.dao.SysUserDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM sys_user
+2025-07-24 10:23:44.154 [http-nio-8002-exec-15] DEBUG x.modules.sys.dao.SysUserDao.selectList_mpCount - ==> Parameters: 
+2025-07-24 10:23:44.157 [http-nio-8002-exec-15] DEBUG x.modules.sys.dao.SysUserDao.selectList_mpCount - <==      Total: 1
+2025-07-24 10:23:44.161 [http-nio-8002-exec-15] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectList - ==>  Preparing: SELECT id, username, password, super_admin, status, updater, update_date, creator, create_date FROM sys_user ORDER BY id ASC LIMIT ?
+2025-07-24 10:23:44.166 [http-nio-8002-exec-15] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectList - ==> Parameters: 10(Long)
+2025-07-24 10:23:44.170 [http-nio-8002-exec-15] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectList - <==      Total: 1
+2025-07-24 10:23:44.197 [http-nio-8002-exec-15] DEBUG xiaozhi.modules.device.dao.DeviceDao.selectCount - ==>  Preparing: SELECT COUNT( * ) AS total FROM ai_device WHERE (user_id = ?)
+2025-07-24 10:23:44.197 [http-nio-8002-exec-15] DEBUG xiaozhi.modules.device.dao.DeviceDao.selectCount - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:23:44.197 [http-nio-8002-exec-15] DEBUG xiaozhi.modules.device.dao.DeviceDao.selectCount - <==      Total: 1
+2025-07-24 10:23:44.206 [http-nio-8002-exec-15] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:23:44.206 [http-nio-8002-exec-15] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:23:44.211 [http-nio-8002-exec-15] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:23:44.212 [http-nio-8002-exec-15] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:23:44.212 [http-nio-8002-exec-15] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:23:44.215 [http-nio-8002-exec-15] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:23:47.395 [http-nio-8002-exec-11] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:23:47.395 [http-nio-8002-exec-11] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:23:47.397 [http-nio-8002-exec-11] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:23:47.399 [http-nio-8002-exec-11] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:23:47.400 [http-nio-8002-exec-11] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:23:47.403 [http-nio-8002-exec-11] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:23:47.483 [http-nio-8002-exec-11] DEBUG x.modules.device.dao.OtaDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM ai_ota
+2025-07-24 10:23:47.487 [http-nio-8002-exec-11] DEBUG x.modules.device.dao.OtaDao.selectList_mpCount - ==> Parameters: 
+2025-07-24 10:23:47.490 [http-nio-8002-exec-11] DEBUG x.modules.device.dao.OtaDao.selectList_mpCount - <==      Total: 1
+2025-07-24 10:23:47.723 [http-nio-8002-exec-18] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:23:47.723 [http-nio-8002-exec-20] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:23:47.723 [http-nio-8002-exec-18] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:23:47.723 [http-nio-8002-exec-20] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:23:47.727 [http-nio-8002-exec-20] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:23:47.727 [http-nio-8002-exec-18] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:23:47.732 [http-nio-8002-exec-20] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:23:47.732 [http-nio-8002-exec-18] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:23:47.732 [http-nio-8002-exec-20] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:23:47.732 [http-nio-8002-exec-18] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:23:47.732 [http-nio-8002-exec-20] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:23:47.732 [http-nio-8002-exec-18] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:23:55.115 [http-nio-8002-exec-21] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:23:55.115 [http-nio-8002-exec-5] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:23:55.116 [http-nio-8002-exec-21] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:23:55.116 [http-nio-8002-exec-5] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:23:55.119 [http-nio-8002-exec-21] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:23:55.119 [http-nio-8002-exec-5] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:23:55.121 [http-nio-8002-exec-21] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:23:55.121 [http-nio-8002-exec-5] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:23:55.121 [http-nio-8002-exec-21] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:23:55.121 [http-nio-8002-exec-5] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:23:55.121 [http-nio-8002-exec-5] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:23:55.121 [http-nio-8002-exec-21] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:23:55.125 [http-nio-8002-exec-5] DEBUG x.modules.sys.dao.SysParamsDao.getValueByCode - ==>  Preparing: select param_value from sys_params where param_code = ?
+2025-07-24 10:23:55.130 [http-nio-8002-exec-5] DEBUG x.modules.sys.dao.SysParamsDao.getValueByCode - ==> Parameters: server.websocket(String)
+2025-07-24 10:23:55.131 [http-nio-8002-exec-5] DEBUG x.modules.sys.dao.SysParamsDao.getValueByCode - <==      Total: 1
+2025-07-24 10:24:00.011 [http-nio-8002-exec-26] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:24:00.012 [http-nio-8002-exec-26] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:24:00.014 [http-nio-8002-exec-26] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:24:00.015 [http-nio-8002-exec-26] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:24:00.016 [http-nio-8002-exec-26] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:24:00.019 [http-nio-8002-exec-26] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:24:00.025 [http-nio-8002-exec-26] DEBUG x.modules.sys.dao.SysParamsDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM sys_params WHERE (param_type = ?)
+2025-07-24 10:24:00.027 [http-nio-8002-exec-26] DEBUG x.modules.sys.dao.SysParamsDao.selectList_mpCount - ==> Parameters: 1(Integer)
+2025-07-24 10:24:00.031 [http-nio-8002-exec-26] DEBUG x.modules.sys.dao.SysParamsDao.selectList_mpCount - <==      Total: 1
+2025-07-24 10:24:00.031 [http-nio-8002-exec-26] DEBUG xiaozhi.modules.sys.dao.SysParamsDao.selectList - ==>  Preparing: SELECT id,param_code,param_value,value_type,param_type,remark,updater,update_date,creator,create_date FROM sys_params WHERE (param_type = ?) LIMIT ?
+2025-07-24 10:24:00.031 [http-nio-8002-exec-26] DEBUG xiaozhi.modules.sys.dao.SysParamsDao.selectList - ==> Parameters: 1(Integer), 10(Long)
+2025-07-24 10:24:00.037 [http-nio-8002-exec-26] DEBUG xiaozhi.modules.sys.dao.SysParamsDao.selectList - <==      Total: 10
+2025-07-24 10:24:00.325 [http-nio-8002-exec-23] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:24:00.325 [http-nio-8002-exec-23] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:24:00.330 [http-nio-8002-exec-23] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:24:00.334 [http-nio-8002-exec-23] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:24:00.334 [http-nio-8002-exec-23] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:24:00.338 [http-nio-8002-exec-23] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:24:13.073 [http-nio-8002-exec-28] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:24:13.074 [http-nio-8002-exec-28] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:24:13.074 [http-nio-8002-exec-25] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:24:13.076 [http-nio-8002-exec-25] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:24:13.078 [http-nio-8002-exec-28] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:24:13.079 [http-nio-8002-exec-25] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:24:13.079 [http-nio-8002-exec-28] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:24:13.079 [http-nio-8002-exec-25] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:24:13.079 [http-nio-8002-exec-28] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:24:13.079 [http-nio-8002-exec-25] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:24:13.082 [http-nio-8002-exec-28] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:24:13.082 [http-nio-8002-exec-25] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:24:13.085 [http-nio-8002-exec-25] DEBUG xiaozhi.modules.agent.dao.AgentDao.selectList - ==>  Preparing: SELECT id,user_id,agent_code,agent_name,asr_model_id,vad_model_id,llm_model_id,vllm_model_id,tts_model_id,tts_voice_id,mem_model_id,intent_model_id,chat_history_conf,system_prompt,summary_memory,lang_code,language,sort,creator,created_at,updater,updated_at FROM ai_agent WHERE (user_id = ?)
+2025-07-24 10:24:13.088 [http-nio-8002-exec-25] DEBUG xiaozhi.modules.agent.dao.AgentDao.selectList - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:24:13.091 [http-nio-8002-exec-25] DEBUG xiaozhi.modules.agent.dao.AgentDao.selectList - <==      Total: 1
+2025-07-24 10:24:13.102 [http-nio-8002-exec-25] DEBUG x.m.d.dao.DeviceDao.getAllLastConnectedAtByAgentId - ==>  Preparing: SELECT last_connected_at FROM ai_device WHERE agent_id = ? order by last_connected_at desc limit 0,1
+2025-07-24 10:24:13.103 [http-nio-8002-exec-25] DEBUG x.m.d.dao.DeviceDao.getAllLastConnectedAtByAgentId - ==> Parameters: a247c954c7f84e2b82130c2057f40688(String)
+2025-07-24 10:24:13.104 [http-nio-8002-exec-25] DEBUG x.m.d.dao.DeviceDao.getAllLastConnectedAtByAgentId - <==      Total: 0
+2025-07-24 10:24:14.540 [http-nio-8002-exec-29] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:24:14.541 [http-nio-8002-exec-29] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:24:14.543 [http-nio-8002-exec-29] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:24:14.544 [http-nio-8002-exec-29] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:24:14.545 [http-nio-8002-exec-29] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:24:14.547 [http-nio-8002-exec-29] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:24:14.552 [http-nio-8002-exec-29] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM ai_model_config WHERE (model_type = ?)
+2025-07-24 10:24:14.552 [http-nio-8002-exec-29] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==> Parameters: llm(String)
+2025-07-24 10:24:14.558 [http-nio-8002-exec-29] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - <==      Total: 1
+2025-07-24 10:24:14.562 [http-nio-8002-exec-29] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==>  Preparing: SELECT id, model_type, model_code, model_name, is_default, is_enabled, config_json, doc_link, remark, sort, updater, update_date, creator, create_date FROM ai_model_config WHERE (model_type = ?) ORDER BY sort ASC LIMIT ?
+2025-07-24 10:24:14.562 [http-nio-8002-exec-29] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==> Parameters: llm(String), 10(Long)
+2025-07-24 10:24:14.570 [http-nio-8002-exec-29] DEBUG x.modules.model.dao.ModelConfigDao.selectList - <==      Total: 10
+2025-07-24 10:24:14.847 [http-nio-8002-exec-30] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:24:14.851 [http-nio-8002-exec-30] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:24:14.855 [http-nio-8002-exec-30] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:24:14.855 [http-nio-8002-exec-30] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:24:14.859 [http-nio-8002-exec-30] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:24:14.859 [http-nio-8002-exec-30] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:24:32.285 [http-nio-8002-exec-1] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:24:32.286 [http-nio-8002-exec-1] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:24:32.288 [http-nio-8002-exec-1] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:24:32.290 [http-nio-8002-exec-1] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:24:32.292 [http-nio-8002-exec-1] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:24:32.294 [http-nio-8002-exec-1] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:24:32.312 [http-nio-8002-exec-1] DEBUG x.m.model.dao.ModelProviderDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM ai_model_provider
+2025-07-24 10:24:32.316 [http-nio-8002-exec-1] DEBUG x.m.model.dao.ModelProviderDao.selectList_mpCount - ==> Parameters: 
+2025-07-24 10:24:32.318 [http-nio-8002-exec-1] DEBUG x.m.model.dao.ModelProviderDao.selectList_mpCount - <==      Total: 1
+2025-07-24 10:24:32.340 [http-nio-8002-exec-1] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==>  Preparing: SELECT id, model_type, provider_code, name, fields, sort, creator, create_date, updater, update_date FROM ai_model_provider ORDER BY model_type ASC, sort ASC LIMIT ?
+2025-07-24 10:24:32.342 [http-nio-8002-exec-1] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==> Parameters: 10(Long)
+2025-07-24 10:24:32.346 [http-nio-8002-exec-1] DEBUG x.modules.model.dao.ModelProviderDao.selectList - <==      Total: 10
+2025-07-24 10:24:32.490 [http-nio-8002-exec-7] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:24:32.491 [http-nio-8002-exec-7] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:24:32.494 [http-nio-8002-exec-7] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:24:32.494 [http-nio-8002-exec-7] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:24:32.498 [http-nio-8002-exec-7] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:24:32.502 [http-nio-8002-exec-7] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:24:50.960 [http-nio-8002-exec-4] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:24:50.961 [http-nio-8002-exec-4] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:24:50.963 [http-nio-8002-exec-4] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:24:50.964 [http-nio-8002-exec-4] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:24:50.965 [http-nio-8002-exec-4] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:24:50.965 [http-nio-8002-exec-4] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:24:51.282 [http-nio-8002-exec-9] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:24:51.282 [http-nio-8002-exec-9] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:24:51.282 [http-nio-8002-exec-9] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:24:51.286 [http-nio-8002-exec-9] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:24:51.286 [http-nio-8002-exec-9] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:24:51.286 [http-nio-8002-exec-9] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:24:51.293 [http-nio-8002-exec-9] DEBUG xiaozhi.modules.agent.dao.AgentDao.selectList - ==>  Preparing: SELECT id,user_id,agent_code,agent_name,asr_model_id,vad_model_id,llm_model_id,vllm_model_id,tts_model_id,tts_voice_id,mem_model_id,intent_model_id,chat_history_conf,system_prompt,summary_memory,lang_code,language,sort,creator,created_at,updater,updated_at FROM ai_agent WHERE (user_id = ?)
+2025-07-24 10:24:51.293 [http-nio-8002-exec-9] DEBUG xiaozhi.modules.agent.dao.AgentDao.selectList - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:24:51.297 [http-nio-8002-exec-9] DEBUG xiaozhi.modules.agent.dao.AgentDao.selectList - <==      Total: 1
+2025-07-24 10:24:51.305 [http-nio-8002-exec-9] DEBUG x.m.d.dao.DeviceDao.getAllLastConnectedAtByAgentId - ==>  Preparing: SELECT last_connected_at FROM ai_device WHERE agent_id = ? order by last_connected_at desc limit 0,1
+2025-07-24 10:24:51.305 [http-nio-8002-exec-9] DEBUG x.m.d.dao.DeviceDao.getAllLastConnectedAtByAgentId - ==> Parameters: a247c954c7f84e2b82130c2057f40688(String)
+2025-07-24 10:24:51.308 [http-nio-8002-exec-9] DEBUG x.m.d.dao.DeviceDao.getAllLastConnectedAtByAgentId - <==      Total: 0
+2025-07-24 10:24:51.311 [http-nio-8002-exec-9] DEBUG x.m.agent.dao.AgentDao.getDeviceCountByAgentId - ==>  Preparing: SELECT COUNT(*) FROM ai_device WHERE agent_id = ?
+2025-07-24 10:24:51.312 [http-nio-8002-exec-9] DEBUG x.m.agent.dao.AgentDao.getDeviceCountByAgentId - ==> Parameters: a247c954c7f84e2b82130c2057f40688(String)
+2025-07-24 10:24:51.312 [http-nio-8002-exec-9] DEBUG x.m.agent.dao.AgentDao.getDeviceCountByAgentId - <==      Total: 1
+2025-07-24 10:50:41.586 [http-nio-8002-exec-8] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:50:41.586 [http-nio-8002-exec-12] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 10:50:41.587 [http-nio-8002-exec-8] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:50:41.587 [http-nio-8002-exec-12] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 10:50:41.590 [http-nio-8002-exec-12] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:50:41.590 [http-nio-8002-exec-8] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 10:50:41.591 [http-nio-8002-exec-12] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:50:41.591 [http-nio-8002-exec-8] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 10:50:41.591 [http-nio-8002-exec-12] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:50:41.594 [http-nio-8002-exec-8] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 10:50:41.596 [http-nio-8002-exec-12] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:50:41.596 [http-nio-8002-exec-8] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 10:50:41.606 [http-nio-8002-exec-8] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM ai_model_config WHERE (model_type = ?)
+2025-07-24 10:50:41.607 [http-nio-8002-exec-8] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==> Parameters: llm(String)
+2025-07-24 10:50:41.610 [http-nio-8002-exec-8] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - <==      Total: 1
+2025-07-24 10:50:41.615 [http-nio-8002-exec-8] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==>  Preparing: SELECT id, model_type, model_code, model_name, is_default, is_enabled, config_json, doc_link, remark, sort, updater, update_date, creator, create_date FROM ai_model_config WHERE (model_type = ?) ORDER BY sort ASC LIMIT ?
+2025-07-24 10:50:41.616 [http-nio-8002-exec-8] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==> Parameters: llm(String), 10(Long)
+2025-07-24 10:50:41.622 [http-nio-8002-exec-8] DEBUG x.modules.model.dao.ModelConfigDao.selectList - <==      Total: 10
+2025-07-24 13:27:46.494 [http-nio-8002-exec-14] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:27:46.494 [http-nio-8002-exec-13] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:27:46.497 [http-nio-8002-exec-13] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:27:46.497 [http-nio-8002-exec-14] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:27:46.499 [http-nio-8002-exec-13] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:27:46.499 [http-nio-8002-exec-14] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:27:46.500 [http-nio-8002-exec-14] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:27:46.500 [http-nio-8002-exec-13] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:27:46.501 [http-nio-8002-exec-14] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:27:46.501 [http-nio-8002-exec-13] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:27:46.502 [http-nio-8002-exec-14] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:27:46.502 [http-nio-8002-exec-13] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:27:46.506 [http-nio-8002-exec-13] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==>  Preparing: SELECT id,model_type,model_code,model_name,is_default,is_enabled,config_json,doc_link,remark,sort,updater,update_date,creator,create_date FROM ai_model_config WHERE id=?
+2025-07-24 13:27:46.509 [http-nio-8002-exec-13] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==> Parameters: LLM_ChatGLMLLM(String)
+2025-07-24 13:27:46.509 [http-nio-8002-exec-14] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==>  Preparing: SELECT id,model_type,provider_code,name,fields,sort,creator,create_date,updater,update_date FROM ai_model_provider WHERE (model_type = ?)
+2025-07-24 13:27:46.509 [http-nio-8002-exec-14] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==> Parameters: llm(String)
+2025-07-24 13:27:46.511 [http-nio-8002-exec-13] DEBUG x.modules.model.dao.ModelConfigDao.selectById - <==      Total: 1
+2025-07-24 13:27:46.511 [http-nio-8002-exec-14] DEBUG x.modules.model.dao.ModelProviderDao.selectList - <==      Total: 8
+2025-07-24 13:27:46.704 [http-nio-8002-exec-17] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:27:46.708 [http-nio-8002-exec-17] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:27:46.710 [http-nio-8002-exec-17] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:27:46.710 [http-nio-8002-exec-17] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:27:46.713 [http-nio-8002-exec-17] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:27:46.715 [http-nio-8002-exec-17] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:27:46.718 [http-nio-8002-exec-17] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==>  Preparing: SELECT id,model_type,provider_code,name,fields,sort,creator,create_date,updater,update_date FROM ai_model_provider WHERE (model_type = ?)
+2025-07-24 13:27:46.720 [http-nio-8002-exec-17] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==> Parameters: llm(String)
+2025-07-24 13:27:46.723 [http-nio-8002-exec-17] DEBUG x.modules.model.dao.ModelProviderDao.selectList - <==      Total: 8
+2025-07-24 13:30:01.430 [http-nio-8002-exec-15] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:30:01.433 [http-nio-8002-exec-15] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:30:01.436 [http-nio-8002-exec-15] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:30:01.438 [http-nio-8002-exec-15] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:30:01.439 [http-nio-8002-exec-15] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:30:01.442 [http-nio-8002-exec-15] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:30:01.447 [http-nio-8002-exec-15] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==>  Preparing: SELECT id,model_type,model_code,model_name,is_default,is_enabled,config_json,doc_link,remark,sort,updater,update_date,creator,create_date FROM ai_model_config WHERE id=?
+2025-07-24 13:30:01.448 [http-nio-8002-exec-15] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==> Parameters: LLM_ChatGLMLLM(String)
+2025-07-24 13:30:01.450 [http-nio-8002-exec-15] DEBUG x.modules.model.dao.ModelConfigDao.selectById - <==      Total: 1
+2025-07-24 13:38:07.650 [http-nio-8002-exec-16] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:38:07.652 [http-nio-8002-exec-16] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:38:07.655 [http-nio-8002-exec-16] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:38:07.657 [http-nio-8002-exec-16] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:38:07.657 [http-nio-8002-exec-16] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:38:07.660 [http-nio-8002-exec-16] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:38:07.664 [http-nio-8002-exec-16] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==>  Preparing: SELECT id,model_type,model_code,model_name,is_default,is_enabled,config_json,doc_link,remark,sort,updater,update_date,creator,create_date FROM ai_model_config WHERE id=?
+2025-07-24 13:38:07.665 [http-nio-8002-exec-16] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==> Parameters: LLM_ChatGLMLLM(String)
+2025-07-24 13:38:07.668 [http-nio-8002-exec-16] DEBUG x.modules.model.dao.ModelConfigDao.selectById - <==      Total: 1
+2025-07-24 13:38:52.121 [http-nio-8002-exec-11] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:38:52.121 [http-nio-8002-exec-11] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:38:52.123 [http-nio-8002-exec-11] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:38:52.124 [http-nio-8002-exec-11] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:38:52.125 [http-nio-8002-exec-11] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:38:52.125 [http-nio-8002-exec-11] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:38:52.131 [http-nio-8002-exec-11] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==>  Preparing: SELECT id,model_type,model_code,model_name,is_default,is_enabled,config_json,doc_link,remark,sort,updater,update_date,creator,create_date FROM ai_model_config WHERE id=?
+2025-07-24 13:38:52.132 [http-nio-8002-exec-11] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==> Parameters: LLM_ChatGLMLLM(String)
+2025-07-24 13:38:52.135 [http-nio-8002-exec-11] DEBUG x.modules.model.dao.ModelConfigDao.selectById - <==      Total: 1
+2025-07-24 13:40:38.419 [http-nio-8002-exec-19] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:40:38.421 [http-nio-8002-exec-19] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:40:38.422 [http-nio-8002-exec-19] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:40:38.424 [http-nio-8002-exec-19] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:40:38.424 [http-nio-8002-exec-19] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:40:38.429 [http-nio-8002-exec-19] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:40:38.433 [http-nio-8002-exec-19] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==>  Preparing: SELECT id,model_type,model_code,model_name,is_default,is_enabled,config_json,doc_link,remark,sort,updater,update_date,creator,create_date FROM ai_model_config WHERE id=?
+2025-07-24 13:40:38.434 [http-nio-8002-exec-19] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==> Parameters: LLM_ChatGLMLLM(String)
+2025-07-24 13:40:38.439 [http-nio-8002-exec-19] DEBUG x.modules.model.dao.ModelConfigDao.selectById - <==      Total: 1
+2025-07-24 13:40:53.573 [http-nio-8002-exec-18] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:40:53.573 [http-nio-8002-exec-18] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:40:53.577 [http-nio-8002-exec-18] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:40:53.578 [http-nio-8002-exec-18] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:40:53.579 [http-nio-8002-exec-18] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:40:53.582 [http-nio-8002-exec-18] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:40:53.585 [http-nio-8002-exec-18] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==>  Preparing: SELECT id,model_type,model_code,model_name,is_default,is_enabled,config_json,doc_link,remark,sort,updater,update_date,creator,create_date FROM ai_model_config WHERE id=?
+2025-07-24 13:40:53.585 [http-nio-8002-exec-18] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==> Parameters: LLM_DifyLLM(String)
+2025-07-24 13:40:53.587 [http-nio-8002-exec-18] DEBUG x.modules.model.dao.ModelConfigDao.selectById - <==      Total: 1
+2025-07-24 13:45:22.050 [http-nio-8002-exec-21] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:45:22.050 [http-nio-8002-exec-20] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:45:22.051 [http-nio-8002-exec-21] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:45:22.051 [http-nio-8002-exec-20] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:45:22.055 [http-nio-8002-exec-20] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:45:22.055 [http-nio-8002-exec-21] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:45:22.055 [http-nio-8002-exec-20] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:45:22.055 [http-nio-8002-exec-21] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:45:22.055 [http-nio-8002-exec-20] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:45:22.055 [http-nio-8002-exec-21] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:45:22.058 [http-nio-8002-exec-21] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:45:22.058 [http-nio-8002-exec-20] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:45:22.064 [http-nio-8002-exec-21] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==>  Preparing: SELECT id,model_type,provider_code,name,fields,sort,creator,create_date,updater,update_date FROM ai_model_provider WHERE (model_type = ?)
+2025-07-24 13:45:22.065 [http-nio-8002-exec-21] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==> Parameters: asr(String)
+2025-07-24 13:45:22.070 [http-nio-8002-exec-21] DEBUG x.modules.model.dao.ModelProviderDao.selectList - <==      Total: 8
+2025-07-24 13:45:22.074 [http-nio-8002-exec-20] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM ai_model_config WHERE (model_type = ?)
+2025-07-24 13:45:22.074 [http-nio-8002-exec-20] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==> Parameters: asr(String)
+2025-07-24 13:45:22.077 [http-nio-8002-exec-20] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - <==      Total: 1
+2025-07-24 13:45:22.082 [http-nio-8002-exec-20] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==>  Preparing: SELECT id, model_type, model_code, model_name, is_default, is_enabled, config_json, doc_link, remark, sort, updater, update_date, creator, create_date FROM ai_model_config WHERE (model_type = ?) ORDER BY sort ASC LIMIT ?
+2025-07-24 13:45:22.083 [http-nio-8002-exec-20] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==> Parameters: asr(String), 10(Long)
+2025-07-24 13:45:22.087 [http-nio-8002-exec-20] DEBUG x.modules.model.dao.ModelConfigDao.selectList - <==      Total: 8
+2025-07-24 13:45:23.754 [http-nio-8002-exec-5] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:45:23.755 [http-nio-8002-exec-5] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:45:23.758 [http-nio-8002-exec-5] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:45:23.759 [http-nio-8002-exec-5] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:45:23.760 [http-nio-8002-exec-5] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:45:23.761 [http-nio-8002-exec-5] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:45:23.777 [http-nio-8002-exec-5] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM ai_model_config WHERE (model_type = ?)
+2025-07-24 13:45:23.778 [http-nio-8002-exec-5] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==> Parameters: vad(String)
+2025-07-24 13:45:23.780 [http-nio-8002-exec-5] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - <==      Total: 1
+2025-07-24 13:45:23.785 [http-nio-8002-exec-5] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==>  Preparing: SELECT id, model_type, model_code, model_name, is_default, is_enabled, config_json, doc_link, remark, sort, updater, update_date, creator, create_date FROM ai_model_config WHERE (model_type = ?) ORDER BY sort ASC LIMIT ?
+2025-07-24 13:45:23.786 [http-nio-8002-exec-5] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==> Parameters: vad(String), 10(Long)
+2025-07-24 13:45:23.790 [http-nio-8002-exec-5] DEBUG x.modules.model.dao.ModelConfigDao.selectList - <==      Total: 1
+2025-07-24 13:45:24.057 [http-nio-8002-exec-22] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:45:24.058 [http-nio-8002-exec-22] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:45:24.061 [http-nio-8002-exec-22] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:45:24.063 [http-nio-8002-exec-22] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:45:24.064 [http-nio-8002-exec-22] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:45:24.065 [http-nio-8002-exec-22] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:45:24.070 [http-nio-8002-exec-22] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==>  Preparing: SELECT id,model_type,provider_code,name,fields,sort,creator,create_date,updater,update_date FROM ai_model_provider WHERE (model_type = ?)
+2025-07-24 13:45:24.071 [http-nio-8002-exec-22] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==> Parameters: vad(String)
+2025-07-24 13:45:24.073 [http-nio-8002-exec-22] DEBUG x.modules.model.dao.ModelProviderDao.selectList - <==      Total: 1
+2025-07-24 13:45:25.903 [http-nio-8002-exec-26] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:45:25.903 [http-nio-8002-exec-27] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:45:25.905 [http-nio-8002-exec-26] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:45:25.905 [http-nio-8002-exec-27] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:45:25.907 [http-nio-8002-exec-27] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:45:25.907 [http-nio-8002-exec-26] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:45:25.907 [http-nio-8002-exec-26] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:45:25.907 [http-nio-8002-exec-27] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:45:25.907 [http-nio-8002-exec-26] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:45:25.907 [http-nio-8002-exec-27] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:45:25.913 [http-nio-8002-exec-26] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:45:25.913 [http-nio-8002-exec-27] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:45:25.915 [http-nio-8002-exec-27] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==>  Preparing: SELECT id,model_type,provider_code,name,fields,sort,creator,create_date,updater,update_date FROM ai_model_provider WHERE (model_type = ?)
+2025-07-24 13:45:25.917 [http-nio-8002-exec-27] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==> Parameters: intent(String)
+2025-07-24 13:45:25.919 [http-nio-8002-exec-27] DEBUG x.modules.model.dao.ModelProviderDao.selectList - <==      Total: 3
+2025-07-24 13:45:25.920 [http-nio-8002-exec-26] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM ai_model_config WHERE (model_type = ?)
+2025-07-24 13:45:25.921 [http-nio-8002-exec-26] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==> Parameters: intent(String)
+2025-07-24 13:45:25.923 [http-nio-8002-exec-26] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - <==      Total: 1
+2025-07-24 13:45:25.928 [http-nio-8002-exec-26] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==>  Preparing: SELECT id, model_type, model_code, model_name, is_default, is_enabled, config_json, doc_link, remark, sort, updater, update_date, creator, create_date FROM ai_model_config WHERE (model_type = ?) ORDER BY sort ASC LIMIT ?
+2025-07-24 13:45:25.929 [http-nio-8002-exec-26] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==> Parameters: intent(String), 10(Long)
+2025-07-24 13:45:25.932 [http-nio-8002-exec-26] DEBUG x.modules.model.dao.ModelConfigDao.selectList - <==      Total: 3
+2025-07-24 13:45:26.559 [http-nio-8002-exec-23] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:45:26.559 [http-nio-8002-exec-23] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:45:26.563 [http-nio-8002-exec-23] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:45:26.563 [http-nio-8002-exec-23] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:45:26.568 [http-nio-8002-exec-23] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:45:26.568 [http-nio-8002-exec-23] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:45:26.580 [http-nio-8002-exec-23] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM ai_model_config WHERE (model_type = ?)
+2025-07-24 13:45:26.580 [http-nio-8002-exec-23] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==> Parameters: vad(String)
+2025-07-24 13:45:26.584 [http-nio-8002-exec-23] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - <==      Total: 1
+2025-07-24 13:45:26.590 [http-nio-8002-exec-23] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==>  Preparing: SELECT id, model_type, model_code, model_name, is_default, is_enabled, config_json, doc_link, remark, sort, updater, update_date, creator, create_date FROM ai_model_config WHERE (model_type = ?) ORDER BY sort ASC LIMIT ?
+2025-07-24 13:45:26.591 [http-nio-8002-exec-23] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==> Parameters: vad(String), 10(Long)
+2025-07-24 13:45:26.591 [http-nio-8002-exec-23] DEBUG x.modules.model.dao.ModelConfigDao.selectList - <==      Total: 1
+2025-07-24 13:45:26.862 [http-nio-8002-exec-24] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:45:26.862 [http-nio-8002-exec-24] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:45:26.867 [http-nio-8002-exec-24] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:45:26.867 [http-nio-8002-exec-24] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:45:26.867 [http-nio-8002-exec-24] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:45:26.867 [http-nio-8002-exec-24] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:45:26.871 [http-nio-8002-exec-24] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==>  Preparing: SELECT id,model_type,provider_code,name,fields,sort,creator,create_date,updater,update_date FROM ai_model_provider WHERE (model_type = ?)
+2025-07-24 13:45:26.871 [http-nio-8002-exec-24] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==> Parameters: vad(String)
+2025-07-24 13:45:26.876 [http-nio-8002-exec-24] DEBUG x.modules.model.dao.ModelProviderDao.selectList - <==      Total: 1
+2025-07-24 13:45:30.413 [http-nio-8002-exec-28] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:45:30.417 [http-nio-8002-exec-25] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:45:30.417 [http-nio-8002-exec-28] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:45:30.417 [http-nio-8002-exec-25] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:45:30.421 [http-nio-8002-exec-25] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:45:30.421 [http-nio-8002-exec-28] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:45:30.423 [http-nio-8002-exec-25] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:45:30.423 [http-nio-8002-exec-28] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:45:30.423 [http-nio-8002-exec-25] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:45:30.424 [http-nio-8002-exec-28] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:45:30.426 [http-nio-8002-exec-28] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:45:30.426 [http-nio-8002-exec-25] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:45:30.429 [http-nio-8002-exec-25] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==>  Preparing: SELECT id,model_type,provider_code,name,fields,sort,creator,create_date,updater,update_date FROM ai_model_provider WHERE (model_type = ?)
+2025-07-24 13:45:30.429 [http-nio-8002-exec-25] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==> Parameters: llm(String)
+2025-07-24 13:45:30.434 [http-nio-8002-exec-25] DEBUG x.modules.model.dao.ModelProviderDao.selectList - <==      Total: 8
+2025-07-24 13:45:30.435 [http-nio-8002-exec-28] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM ai_model_config WHERE (model_type = ?)
+2025-07-24 13:45:30.436 [http-nio-8002-exec-28] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==> Parameters: llm(String)
+2025-07-24 13:45:30.438 [http-nio-8002-exec-28] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - <==      Total: 1
+2025-07-24 13:45:30.441 [http-nio-8002-exec-28] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==>  Preparing: SELECT id, model_type, model_code, model_name, is_default, is_enabled, config_json, doc_link, remark, sort, updater, update_date, creator, create_date FROM ai_model_config WHERE (model_type = ?) ORDER BY sort ASC LIMIT ?
+2025-07-24 13:45:30.441 [http-nio-8002-exec-28] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==> Parameters: llm(String), 10(Long)
+2025-07-24 13:45:30.447 [http-nio-8002-exec-28] DEBUG x.modules.model.dao.ModelConfigDao.selectList - <==      Total: 10
+2025-07-24 13:45:37.817 [http-nio-8002-exec-29] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:45:37.817 [http-nio-8002-exec-29] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:45:37.820 [http-nio-8002-exec-29] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:45:37.821 [http-nio-8002-exec-29] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:45:37.821 [http-nio-8002-exec-29] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:45:37.822 [http-nio-8002-exec-29] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:45:37.863 [http-nio-8002-exec-29] DEBUG x.m.sys.dao.SysDictTypeDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM sys_dict_type
+2025-07-24 13:45:37.863 [http-nio-8002-exec-29] DEBUG x.m.sys.dao.SysDictTypeDao.selectList_mpCount - ==> Parameters: 
+2025-07-24 13:45:37.867 [http-nio-8002-exec-29] DEBUG x.m.sys.dao.SysDictTypeDao.selectList_mpCount - <==      Total: 1
+2025-07-24 13:45:37.880 [http-nio-8002-exec-29] DEBUG xiaozhi.modules.sys.dao.SysDictTypeDao.selectList - ==>  Preparing: SELECT id, dict_type, dict_name, remark, sort, updater, update_date, creator, create_date FROM sys_dict_type ORDER BY sort ASC LIMIT ?
+2025-07-24 13:45:37.880 [http-nio-8002-exec-29] DEBUG xiaozhi.modules.sys.dao.SysDictTypeDao.selectList - ==> Parameters: 100(Long)
+2025-07-24 13:45:37.884 [http-nio-8002-exec-29] DEBUG xiaozhi.modules.sys.dao.SysDictTypeDao.selectList - <==      Total: 2
+2025-07-24 13:45:37.910 [http-nio-8002-exec-29] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id IN ( ? )
+2025-07-24 13:45:37.910 [http-nio-8002-exec-29] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - ==> Parameters: 1(Long)
+2025-07-24 13:45:37.910 [http-nio-8002-exec-29] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - <==      Total: 0
+2025-07-24 13:45:38.137 [http-nio-8002-exec-2] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:45:38.138 [http-nio-8002-exec-2] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:45:38.140 [http-nio-8002-exec-2] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:45:38.140 [http-nio-8002-exec-2] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:45:38.144 [http-nio-8002-exec-2] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:45:38.144 [http-nio-8002-exec-2] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:45:38.257 [http-nio-8002-exec-1] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:45:38.258 [http-nio-8002-exec-1] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:45:38.261 [http-nio-8002-exec-1] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:45:38.265 [http-nio-8002-exec-1] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:45:38.265 [http-nio-8002-exec-1] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:45:38.268 [http-nio-8002-exec-1] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:45:38.313 [http-nio-8002-exec-1] DEBUG x.m.sys.dao.SysDictDataDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM sys_dict_data WHERE (dict_type_id = ?)
+2025-07-24 13:45:38.314 [http-nio-8002-exec-1] DEBUG x.m.sys.dao.SysDictDataDao.selectList_mpCount - ==> Parameters: 101(Long)
+2025-07-24 13:45:38.316 [http-nio-8002-exec-1] DEBUG x.m.sys.dao.SysDictDataDao.selectList_mpCount - <==      Total: 1
+2025-07-24 13:45:38.327 [http-nio-8002-exec-1] DEBUG xiaozhi.modules.sys.dao.SysDictDataDao.selectList - ==>  Preparing: SELECT id, dict_type_id, dict_label, dict_value, remark, sort, updater, update_date, creator, create_date FROM sys_dict_data WHERE (dict_type_id = ?) ORDER BY sort ASC LIMIT ?
+2025-07-24 13:45:38.328 [http-nio-8002-exec-1] DEBUG xiaozhi.modules.sys.dao.SysDictDataDao.selectList - ==> Parameters: 101(Long), 10(Long)
+2025-07-24 13:45:38.332 [http-nio-8002-exec-1] DEBUG xiaozhi.modules.sys.dao.SysDictDataDao.selectList - <==      Total: 10
+2025-07-24 13:45:38.341 [http-nio-8002-exec-1] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id IN ( ? )
+2025-07-24 13:45:38.341 [http-nio-8002-exec-1] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - ==> Parameters: 1(Long)
+2025-07-24 13:45:38.346 [http-nio-8002-exec-1] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - <==      Total: 0
+2025-07-24 13:45:48.205 [http-nio-8002-exec-7] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:45:48.205 [http-nio-8002-exec-7] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:45:48.210 [http-nio-8002-exec-7] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:45:48.212 [http-nio-8002-exec-7] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:45:48.213 [http-nio-8002-exec-7] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:45:48.216 [http-nio-8002-exec-7] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:45:48.257 [http-nio-8002-exec-7] DEBUG x.m.sys.dao.SysDictDataDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM sys_dict_data WHERE (dict_type_id = ?)
+2025-07-24 13:45:48.258 [http-nio-8002-exec-7] DEBUG x.m.sys.dao.SysDictDataDao.selectList_mpCount - ==> Parameters: 101(Long)
+2025-07-24 13:45:48.260 [http-nio-8002-exec-7] DEBUG x.m.sys.dao.SysDictDataDao.selectList_mpCount - <==      Total: 1
+2025-07-24 13:45:48.274 [http-nio-8002-exec-7] DEBUG xiaozhi.modules.sys.dao.SysDictDataDao.selectList - ==>  Preparing: SELECT id, dict_type_id, dict_label, dict_value, remark, sort, updater, update_date, creator, create_date FROM sys_dict_data WHERE (dict_type_id = ?) ORDER BY sort ASC LIMIT ?,?
+2025-07-24 13:45:48.276 [http-nio-8002-exec-7] DEBUG xiaozhi.modules.sys.dao.SysDictDataDao.selectList - ==> Parameters: 101(Long), 10(Long), 10(Long)
+2025-07-24 13:45:48.281 [http-nio-8002-exec-7] DEBUG xiaozhi.modules.sys.dao.SysDictDataDao.selectList - <==      Total: 10
+2025-07-24 13:45:48.288 [http-nio-8002-exec-7] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id IN ( ? )
+2025-07-24 13:45:48.290 [http-nio-8002-exec-7] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - ==> Parameters: 1(Long)
+2025-07-24 13:45:48.290 [http-nio-8002-exec-7] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - <==      Total: 0
+2025-07-24 13:46:03.289 [http-nio-8002-exec-6] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:46:03.291 [http-nio-8002-exec-6] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:46:03.295 [http-nio-8002-exec-6] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:46:03.295 [http-nio-8002-exec-6] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:46:03.299 [http-nio-8002-exec-6] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:46:03.305 [http-nio-8002-exec-6] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:46:03.338 [http-nio-8002-exec-6] DEBUG x.m.sys.dao.SysDictDataDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM sys_dict_data WHERE (dict_type_id = ?)
+2025-07-24 13:46:03.339 [http-nio-8002-exec-6] DEBUG x.m.sys.dao.SysDictDataDao.selectList_mpCount - ==> Parameters: 101(Long)
+2025-07-24 13:46:03.342 [http-nio-8002-exec-6] DEBUG x.m.sys.dao.SysDictDataDao.selectList_mpCount - <==      Total: 1
+2025-07-24 13:46:03.348 [http-nio-8002-exec-6] DEBUG xiaozhi.modules.sys.dao.SysDictDataDao.selectList - ==>  Preparing: SELECT id, dict_type_id, dict_label, dict_value, remark, sort, updater, update_date, creator, create_date FROM sys_dict_data WHERE (dict_type_id = ?) ORDER BY sort ASC LIMIT ?,?
+2025-07-24 13:46:03.349 [http-nio-8002-exec-6] DEBUG xiaozhi.modules.sys.dao.SysDictDataDao.selectList - ==> Parameters: 101(Long), 20(Long), 10(Long)
+2025-07-24 13:46:03.354 [http-nio-8002-exec-6] DEBUG xiaozhi.modules.sys.dao.SysDictDataDao.selectList - <==      Total: 10
+2025-07-24 13:46:03.357 [http-nio-8002-exec-6] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id IN ( ? )
+2025-07-24 13:46:03.359 [http-nio-8002-exec-6] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - ==> Parameters: 1(Long)
+2025-07-24 13:46:03.361 [http-nio-8002-exec-6] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - <==      Total: 0
+2025-07-24 13:46:06.326 [http-nio-8002-exec-4] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:46:06.330 [http-nio-8002-exec-4] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:46:06.331 [http-nio-8002-exec-4] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:46:06.334 [http-nio-8002-exec-4] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:46:06.337 [http-nio-8002-exec-4] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:46:06.340 [http-nio-8002-exec-4] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:46:06.375 [http-nio-8002-exec-4] DEBUG x.m.sys.dao.SysDictDataDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM sys_dict_data WHERE (dict_type_id = ?)
+2025-07-24 13:46:06.375 [http-nio-8002-exec-4] DEBUG x.m.sys.dao.SysDictDataDao.selectList_mpCount - ==> Parameters: 102(Long)
+2025-07-24 13:46:06.375 [http-nio-8002-exec-4] DEBUG x.m.sys.dao.SysDictDataDao.selectList_mpCount - <==      Total: 1
+2025-07-24 13:46:06.385 [http-nio-8002-exec-4] DEBUG xiaozhi.modules.sys.dao.SysDictDataDao.selectList - ==>  Preparing: SELECT id, dict_type_id, dict_label, dict_value, remark, sort, updater, update_date, creator, create_date FROM sys_dict_data WHERE (dict_type_id = ?) ORDER BY sort ASC LIMIT ?,?
+2025-07-24 13:46:06.385 [http-nio-8002-exec-4] DEBUG xiaozhi.modules.sys.dao.SysDictDataDao.selectList - ==> Parameters: 102(Long), 20(Long), 10(Long)
+2025-07-24 13:46:06.389 [http-nio-8002-exec-4] DEBUG xiaozhi.modules.sys.dao.SysDictDataDao.selectList - <==      Total: 10
+2025-07-24 13:46:06.393 [http-nio-8002-exec-4] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id IN ( ? )
+2025-07-24 13:46:06.393 [http-nio-8002-exec-4] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - ==> Parameters: 1(Long)
+2025-07-24 13:46:06.398 [http-nio-8002-exec-4] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - <==      Total: 0
+2025-07-24 13:46:14.150 [http-nio-8002-exec-3] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:46:14.150 [http-nio-8002-exec-3] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:46:14.156 [http-nio-8002-exec-3] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:46:14.157 [http-nio-8002-exec-3] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:46:14.158 [http-nio-8002-exec-3] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:46:14.161 [http-nio-8002-exec-3] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:46:14.184 [http-nio-8002-exec-3] DEBUG x.m.sys.dao.SysDictDataDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM sys_dict_data WHERE (dict_type_id = ?)
+2025-07-24 13:46:14.184 [http-nio-8002-exec-3] DEBUG x.m.sys.dao.SysDictDataDao.selectList_mpCount - ==> Parameters: 101(Long)
+2025-07-24 13:46:14.188 [http-nio-8002-exec-3] DEBUG x.m.sys.dao.SysDictDataDao.selectList_mpCount - <==      Total: 1
+2025-07-24 13:46:14.196 [http-nio-8002-exec-3] DEBUG xiaozhi.modules.sys.dao.SysDictDataDao.selectList - ==>  Preparing: SELECT id, dict_type_id, dict_label, dict_value, remark, sort, updater, update_date, creator, create_date FROM sys_dict_data WHERE (dict_type_id = ?) ORDER BY sort ASC LIMIT ?,?
+2025-07-24 13:46:14.196 [http-nio-8002-exec-3] DEBUG xiaozhi.modules.sys.dao.SysDictDataDao.selectList - ==> Parameters: 101(Long), 20(Long), 10(Long)
+2025-07-24 13:46:14.196 [http-nio-8002-exec-3] DEBUG xiaozhi.modules.sys.dao.SysDictDataDao.selectList - <==      Total: 10
+2025-07-24 13:46:14.200 [http-nio-8002-exec-3] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id IN ( ? )
+2025-07-24 13:46:14.200 [http-nio-8002-exec-3] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - ==> Parameters: 1(Long)
+2025-07-24 13:46:14.204 [http-nio-8002-exec-3] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - <==      Total: 0
+2025-07-24 13:46:19.679 [http-nio-8002-exec-9] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:46:19.679 [http-nio-8002-exec-10] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:46:19.679 [http-nio-8002-exec-10] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:46:19.679 [http-nio-8002-exec-9] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:46:19.681 [http-nio-8002-exec-10] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:46:19.681 [http-nio-8002-exec-9] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:46:19.682 [http-nio-8002-exec-10] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:46:19.682 [http-nio-8002-exec-9] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:46:19.682 [http-nio-8002-exec-10] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:46:19.682 [http-nio-8002-exec-9] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:46:19.682 [http-nio-8002-exec-9] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:46:19.682 [http-nio-8002-exec-10] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:46:19.703 [http-nio-8002-exec-9] DEBUG x.m.sys.dao.SysDictTypeDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM sys_dict_type
+2025-07-24 13:46:19.704 [http-nio-8002-exec-9] DEBUG x.m.sys.dao.SysDictTypeDao.selectList_mpCount - ==> Parameters: 
+2025-07-24 13:46:19.706 [http-nio-8002-exec-9] DEBUG x.m.sys.dao.SysDictTypeDao.selectList_mpCount - <==      Total: 1
+2025-07-24 13:46:19.707 [http-nio-8002-exec-9] DEBUG xiaozhi.modules.sys.dao.SysDictTypeDao.selectList - ==>  Preparing: SELECT id, dict_type, dict_name, remark, sort, updater, update_date, creator, create_date FROM sys_dict_type ORDER BY sort ASC LIMIT ?
+2025-07-24 13:46:19.707 [http-nio-8002-exec-9] DEBUG xiaozhi.modules.sys.dao.SysDictTypeDao.selectList - ==> Parameters: 100(Long)
+2025-07-24 13:46:19.713 [http-nio-8002-exec-9] DEBUG xiaozhi.modules.sys.dao.SysDictTypeDao.selectList - <==      Total: 2
+2025-07-24 13:46:19.713 [http-nio-8002-exec-9] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id IN ( ? )
+2025-07-24 13:46:19.713 [http-nio-8002-exec-9] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - ==> Parameters: 1(Long)
+2025-07-24 13:46:19.717 [http-nio-8002-exec-9] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - <==      Total: 0
+2025-07-24 13:46:19.743 [http-nio-8002-exec-8] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:46:19.747 [http-nio-8002-exec-8] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:46:19.751 [http-nio-8002-exec-8] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:46:19.751 [http-nio-8002-exec-8] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:46:19.751 [http-nio-8002-exec-8] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:46:19.756 [http-nio-8002-exec-8] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:46:19.778 [http-nio-8002-exec-8] DEBUG x.m.sys.dao.SysDictDataDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM sys_dict_data WHERE (dict_type_id = ?)
+2025-07-24 13:46:19.782 [http-nio-8002-exec-8] DEBUG x.m.sys.dao.SysDictDataDao.selectList_mpCount - ==> Parameters: 101(Long)
+2025-07-24 13:46:19.785 [http-nio-8002-exec-8] DEBUG x.m.sys.dao.SysDictDataDao.selectList_mpCount - <==      Total: 1
+2025-07-24 13:46:19.792 [http-nio-8002-exec-8] DEBUG xiaozhi.modules.sys.dao.SysDictDataDao.selectList - ==>  Preparing: SELECT id, dict_type_id, dict_label, dict_value, remark, sort, updater, update_date, creator, create_date FROM sys_dict_data WHERE (dict_type_id = ?) ORDER BY sort ASC LIMIT ?
+2025-07-24 13:46:19.792 [http-nio-8002-exec-8] DEBUG xiaozhi.modules.sys.dao.SysDictDataDao.selectList - ==> Parameters: 101(Long), 10(Long)
+2025-07-24 13:46:19.798 [http-nio-8002-exec-8] DEBUG xiaozhi.modules.sys.dao.SysDictDataDao.selectList - <==      Total: 10
+2025-07-24 13:46:19.802 [http-nio-8002-exec-8] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id IN ( ? )
+2025-07-24 13:46:19.805 [http-nio-8002-exec-8] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - ==> Parameters: 1(Long)
+2025-07-24 13:46:19.808 [http-nio-8002-exec-8] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectBatchIds - <==      Total: 0
+2025-07-24 13:46:26.494 [http-nio-8002-exec-13] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:46:26.494 [http-nio-8002-exec-14] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:46:26.495 [http-nio-8002-exec-13] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:46:26.495 [http-nio-8002-exec-14] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:46:26.497 [http-nio-8002-exec-13] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:46:26.497 [http-nio-8002-exec-14] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:46:26.499 [http-nio-8002-exec-13] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:46:26.499 [http-nio-8002-exec-14] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:46:26.499 [http-nio-8002-exec-13] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:46:26.499 [http-nio-8002-exec-14] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:46:26.501 [http-nio-8002-exec-13] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:46:26.501 [http-nio-8002-exec-14] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:46:26.512 [http-nio-8002-exec-13] DEBUG x.m.model.dao.ModelProviderDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM ai_model_provider
+2025-07-24 13:46:26.513 [http-nio-8002-exec-13] DEBUG x.m.model.dao.ModelProviderDao.selectList_mpCount - ==> Parameters: 
+2025-07-24 13:46:26.515 [http-nio-8002-exec-13] DEBUG x.m.model.dao.ModelProviderDao.selectList_mpCount - <==      Total: 1
+2025-07-24 13:46:26.516 [http-nio-8002-exec-13] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==>  Preparing: SELECT id, model_type, provider_code, name, fields, sort, creator, create_date, updater, update_date FROM ai_model_provider ORDER BY model_type ASC, sort ASC LIMIT ?
+2025-07-24 13:46:26.516 [http-nio-8002-exec-13] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==> Parameters: 10(Long)
+2025-07-24 13:46:26.521 [http-nio-8002-exec-13] DEBUG x.modules.model.dao.ModelProviderDao.selectList - <==      Total: 10
+2025-07-24 13:46:33.895 [http-nio-8002-exec-15] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:46:33.895 [http-nio-8002-exec-16] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:46:33.896 [http-nio-8002-exec-16] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:46:33.896 [http-nio-8002-exec-15] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:46:33.899 [http-nio-8002-exec-16] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:46:33.899 [http-nio-8002-exec-15] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:46:33.899 [http-nio-8002-exec-15] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:46:33.899 [http-nio-8002-exec-16] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:46:33.899 [http-nio-8002-exec-16] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:46:33.899 [http-nio-8002-exec-15] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:46:33.904 [http-nio-8002-exec-16] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:46:33.904 [http-nio-8002-exec-15] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:46:36.776 [http-nio-8002-exec-19] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:46:36.777 [http-nio-8002-exec-19] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:46:36.779 [http-nio-8002-exec-19] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:46:36.780 [http-nio-8002-exec-19] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:46:36.780 [http-nio-8002-exec-19] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:46:36.782 [http-nio-8002-exec-19] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 13:46:36.788 [http-nio-8002-exec-19] DEBUG x.modules.sys.dao.SysParamsDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM sys_params WHERE (param_type = ?)
+2025-07-24 13:46:36.788 [http-nio-8002-exec-19] DEBUG x.modules.sys.dao.SysParamsDao.selectList_mpCount - ==> Parameters: 1(Integer)
+2025-07-24 13:46:36.788 [http-nio-8002-exec-19] DEBUG x.modules.sys.dao.SysParamsDao.selectList_mpCount - <==      Total: 1
+2025-07-24 13:46:36.794 [http-nio-8002-exec-19] DEBUG xiaozhi.modules.sys.dao.SysParamsDao.selectList - ==>  Preparing: SELECT id,param_code,param_value,value_type,param_type,remark,updater,update_date,creator,create_date FROM sys_params WHERE (param_type = ?) LIMIT ?
+2025-07-24 13:46:36.796 [http-nio-8002-exec-19] DEBUG xiaozhi.modules.sys.dao.SysParamsDao.selectList - ==> Parameters: 1(Integer), 10(Long)
+2025-07-24 13:46:36.796 [http-nio-8002-exec-19] DEBUG xiaozhi.modules.sys.dao.SysParamsDao.selectList - <==      Total: 10
+2025-07-24 13:46:37.092 [http-nio-8002-exec-18] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 13:46:37.094 [http-nio-8002-exec-18] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 13:46:37.098 [http-nio-8002-exec-18] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 13:46:37.099 [http-nio-8002-exec-18] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 13:46:37.099 [http-nio-8002-exec-18] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 13:46:37.101 [http-nio-8002-exec-18] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 15:55:28.966 [http-nio-8002-exec-20] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 15:55:28.967 [http-nio-8002-exec-20] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 15:55:28.967 [http-nio-8002-exec-20] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 15:55:28.971 [http-nio-8002-exec-20] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 15:55:28.971 [http-nio-8002-exec-20] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 15:55:28.973 [http-nio-8002-exec-20] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 15:55:28.986 [http-nio-8002-exec-20] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM ai_model_config WHERE (model_type = ?)
+2025-07-24 15:55:28.988 [http-nio-8002-exec-20] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==> Parameters: llm(String)
+2025-07-24 15:55:28.990 [http-nio-8002-exec-20] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - <==      Total: 1
+2025-07-24 15:55:28.994 [http-nio-8002-exec-20] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==>  Preparing: SELECT id, model_type, model_code, model_name, is_default, is_enabled, config_json, doc_link, remark, sort, updater, update_date, creator, create_date FROM ai_model_config WHERE (model_type = ?) ORDER BY sort ASC LIMIT ?
+2025-07-24 15:55:28.994 [http-nio-8002-exec-20] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==> Parameters: llm(String), 10(Long)
+2025-07-24 15:55:28.997 [http-nio-8002-exec-20] DEBUG x.modules.model.dao.ModelConfigDao.selectList - <==      Total: 10
+2025-07-24 15:55:29.121 [http-nio-8002-exec-5] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 15:55:29.122 [http-nio-8002-exec-5] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 15:55:29.123 [http-nio-8002-exec-5] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 15:55:29.123 [http-nio-8002-exec-5] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 15:55:29.123 [http-nio-8002-exec-5] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 15:55:29.127 [http-nio-8002-exec-5] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 15:55:37.860 [http-nio-8002-exec-27] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 15:55:37.861 [http-nio-8002-exec-27] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 15:55:37.861 [http-nio-8002-exec-27] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 15:55:37.864 [http-nio-8002-exec-27] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 15:55:37.864 [http-nio-8002-exec-27] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 15:55:37.864 [http-nio-8002-exec-27] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 15:55:37.876 [http-nio-8002-exec-27] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM ai_model_config WHERE (model_type = ?)
+2025-07-24 15:55:37.876 [http-nio-8002-exec-27] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==> Parameters: vllm(String)
+2025-07-24 15:55:37.880 [http-nio-8002-exec-27] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - <==      Total: 1
+2025-07-24 15:55:37.883 [http-nio-8002-exec-27] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==>  Preparing: SELECT id, model_type, model_code, model_name, is_default, is_enabled, config_json, doc_link, remark, sort, updater, update_date, creator, create_date FROM ai_model_config WHERE (model_type = ?) ORDER BY sort ASC LIMIT ?
+2025-07-24 15:55:37.884 [http-nio-8002-exec-27] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==> Parameters: vllm(String), 10(Long)
+2025-07-24 15:55:37.888 [http-nio-8002-exec-27] DEBUG x.modules.model.dao.ModelConfigDao.selectList - <==      Total: 2
+2025-07-24 15:55:38.164 [http-nio-8002-exec-26] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 15:55:38.164 [http-nio-8002-exec-26] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 15:55:38.171 [http-nio-8002-exec-26] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 15:55:38.171 [http-nio-8002-exec-26] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 15:55:38.171 [http-nio-8002-exec-26] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 15:55:38.176 [http-nio-8002-exec-26] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 15:55:38.181 [http-nio-8002-exec-26] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==>  Preparing: SELECT id,model_type,provider_code,name,fields,sort,creator,create_date,updater,update_date FROM ai_model_provider WHERE (model_type = ?)
+2025-07-24 15:55:38.183 [http-nio-8002-exec-26] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==> Parameters: vllm(String)
+2025-07-24 15:55:38.183 [http-nio-8002-exec-26] DEBUG x.modules.model.dao.ModelProviderDao.selectList - <==      Total: 1
+2025-07-24 15:55:51.460 [http-nio-8002-exec-23] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 15:55:51.460 [http-nio-8002-exec-23] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 15:55:51.460 [http-nio-8002-exec-24] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 15:55:51.460 [http-nio-8002-exec-24] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 15:55:51.463 [http-nio-8002-exec-23] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 15:55:51.463 [http-nio-8002-exec-24] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 15:55:51.463 [http-nio-8002-exec-23] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 15:55:51.463 [http-nio-8002-exec-23] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 15:55:51.463 [http-nio-8002-exec-24] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 15:55:51.466 [http-nio-8002-exec-24] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 15:55:51.467 [http-nio-8002-exec-23] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 15:55:51.467 [http-nio-8002-exec-24] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 15:55:51.472 [http-nio-8002-exec-24] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==>  Preparing: SELECT id,model_type,provider_code,name,fields,sort,creator,create_date,updater,update_date FROM ai_model_provider WHERE (model_type = ?)
+2025-07-24 15:55:51.473 [http-nio-8002-exec-24] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==> Parameters: intent(String)
+2025-07-24 15:55:51.475 [http-nio-8002-exec-23] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM ai_model_config WHERE (model_type = ?)
+2025-07-24 15:55:51.476 [http-nio-8002-exec-24] DEBUG x.modules.model.dao.ModelProviderDao.selectList - <==      Total: 3
+2025-07-24 15:55:51.476 [http-nio-8002-exec-23] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==> Parameters: intent(String)
+2025-07-24 15:55:51.478 [http-nio-8002-exec-23] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - <==      Total: 1
+2025-07-24 15:55:51.482 [http-nio-8002-exec-23] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==>  Preparing: SELECT id, model_type, model_code, model_name, is_default, is_enabled, config_json, doc_link, remark, sort, updater, update_date, creator, create_date FROM ai_model_config WHERE (model_type = ?) ORDER BY sort ASC LIMIT ?
+2025-07-24 15:55:51.482 [http-nio-8002-exec-23] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==> Parameters: intent(String), 10(Long)
+2025-07-24 15:55:51.482 [http-nio-8002-exec-23] DEBUG x.modules.model.dao.ModelConfigDao.selectList - <==      Total: 3
+2025-07-24 15:55:59.265 [http-nio-8002-exec-25] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 15:55:59.265 [http-nio-8002-exec-25] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 15:55:59.269 [http-nio-8002-exec-25] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 15:55:59.269 [http-nio-8002-exec-25] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 15:55:59.269 [http-nio-8002-exec-25] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 15:55:59.273 [http-nio-8002-exec-25] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 15:55:59.281 [http-nio-8002-exec-25] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM ai_model_config WHERE (model_type = ?)
+2025-07-24 15:55:59.281 [http-nio-8002-exec-25] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==> Parameters: vllm(String)
+2025-07-24 15:55:59.284 [http-nio-8002-exec-25] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - <==      Total: 1
+2025-07-24 15:55:59.289 [http-nio-8002-exec-25] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==>  Preparing: SELECT id, model_type, model_code, model_name, is_default, is_enabled, config_json, doc_link, remark, sort, updater, update_date, creator, create_date FROM ai_model_config WHERE (model_type = ?) ORDER BY sort ASC LIMIT ?
+2025-07-24 15:55:59.290 [http-nio-8002-exec-25] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==> Parameters: vllm(String), 10(Long)
+2025-07-24 15:55:59.293 [http-nio-8002-exec-25] DEBUG x.modules.model.dao.ModelConfigDao.selectList - <==      Total: 2
+2025-07-24 15:55:59.568 [http-nio-8002-exec-28] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 15:55:59.572 [http-nio-8002-exec-28] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 15:55:59.572 [http-nio-8002-exec-28] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 15:55:59.576 [http-nio-8002-exec-28] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 15:55:59.576 [http-nio-8002-exec-28] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 15:55:59.576 [http-nio-8002-exec-28] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 15:55:59.581 [http-nio-8002-exec-28] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==>  Preparing: SELECT id,model_type,provider_code,name,fields,sort,creator,create_date,updater,update_date FROM ai_model_provider WHERE (model_type = ?)
+2025-07-24 15:55:59.581 [http-nio-8002-exec-28] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==> Parameters: vllm(String)
+2025-07-24 15:55:59.586 [http-nio-8002-exec-28] DEBUG x.modules.model.dao.ModelProviderDao.selectList - <==      Total: 1
+2025-07-24 15:56:00.853 [http-nio-8002-exec-29] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 15:56:00.854 [http-nio-8002-exec-29] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 15:56:00.855 [http-nio-8002-exec-2] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 15:56:00.856 [http-nio-8002-exec-2] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 15:56:00.856 [http-nio-8002-exec-29] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 15:56:00.858 [http-nio-8002-exec-2] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 15:56:00.858 [http-nio-8002-exec-29] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 15:56:00.858 [http-nio-8002-exec-29] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 15:56:00.858 [http-nio-8002-exec-2] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 15:56:00.858 [http-nio-8002-exec-2] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 15:56:00.862 [http-nio-8002-exec-29] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 15:56:00.862 [http-nio-8002-exec-2] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 15:56:00.865 [http-nio-8002-exec-2] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==>  Preparing: SELECT id,model_type,provider_code,name,fields,sort,creator,create_date,updater,update_date FROM ai_model_provider WHERE (model_type = ?)
+2025-07-24 15:56:00.865 [http-nio-8002-exec-2] DEBUG x.modules.model.dao.ModelProviderDao.selectList - ==> Parameters: llm(String)
+2025-07-24 15:56:00.871 [http-nio-8002-exec-29] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM ai_model_config WHERE (model_type = ?)
+2025-07-24 15:56:00.871 [http-nio-8002-exec-2] DEBUG x.modules.model.dao.ModelProviderDao.selectList - <==      Total: 8
+2025-07-24 15:56:00.871 [http-nio-8002-exec-29] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==> Parameters: llm(String)
+2025-07-24 15:56:00.873 [http-nio-8002-exec-29] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - <==      Total: 1
+2025-07-24 15:56:00.877 [http-nio-8002-exec-29] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==>  Preparing: SELECT id, model_type, model_code, model_name, is_default, is_enabled, config_json, doc_link, remark, sort, updater, update_date, creator, create_date FROM ai_model_config WHERE (model_type = ?) ORDER BY sort ASC LIMIT ?
+2025-07-24 15:56:00.877 [http-nio-8002-exec-29] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==> Parameters: llm(String), 10(Long)
+2025-07-24 15:56:00.883 [http-nio-8002-exec-29] DEBUG x.modules.model.dao.ModelConfigDao.selectList - <==      Total: 10
+2025-07-24 15:56:12.479 [http-nio-8002-exec-30] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 15:56:12.480 [http-nio-8002-exec-30] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 15:56:12.483 [http-nio-8002-exec-30] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 15:56:12.484 [http-nio-8002-exec-30] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 15:56:12.484 [http-nio-8002-exec-30] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 15:56:12.488 [http-nio-8002-exec-30] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 15:56:12.493 [http-nio-8002-exec-30] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==>  Preparing: SELECT id,model_type,model_code,model_name,is_default,is_enabled,config_json,doc_link,remark,sort,updater,update_date,creator,create_date FROM ai_model_config WHERE id=?
+2025-07-24 15:56:12.493 [http-nio-8002-exec-30] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==> Parameters: LLM_DifyLLM(String)
+2025-07-24 15:56:12.496 [http-nio-8002-exec-30] DEBUG x.modules.model.dao.ModelConfigDao.selectById - <==      Total: 1
+2025-07-24 15:56:12.521 [http-nio-8002-exec-30] DEBUG xiaozhi.modules.model.dao.ModelConfigDao.update - ==>  Preparing: UPDATE ai_model_config SET is_default=?, updater=?, update_date=? WHERE (model_type = ?)
+2025-07-24 15:56:12.524 [http-nio-8002-exec-30] DEBUG xiaozhi.modules.model.dao.ModelConfigDao.update - ==> Parameters: 0(Integer), 1941503698669760514(Long), 2025-07-24 15:56:12.508(Timestamp), LLM(String)
+2025-07-24 15:56:12.533 [http-nio-8002-exec-30] DEBUG xiaozhi.modules.model.dao.ModelConfigDao.update - <==    Updates: 14
+2025-07-24 15:56:12.556 [http-nio-8002-exec-30] DEBUG x.modules.model.dao.ModelConfigDao.updateById - ==>  Preparing: UPDATE ai_model_config SET model_type=?, model_code=?, model_name=?, is_default=?, is_enabled=?, config_json=?, doc_link=?, remark=?, sort=?, updater=?, update_date=? WHERE id=?
+2025-07-24 15:56:12.560 [http-nio-8002-exec-30] DEBUG x.modules.model.dao.ModelConfigDao.updateById - ==> Parameters: LLM(String), DifyLLM(String), Dify(String), 1(Integer), 1(Integer), {"mode":"chat-messages","type":"dify","api_key":"你的api_key","base_url":"https://api.dify.ai/v1"}(String), https://cloud.dify.ai/(String), Dify配置说明：
+1. 访问 https://cloud.dify.ai/
+2. 注册并获取API密钥
+3. 填入配置文件中
+4. 支持多种对话模式：workflows/run, chat-messages, completion-messages
+5. 平台设置的角色定义会失效，需要在Dify控制台设置
+注意：建议使用本地部署的Dify接口，国内部分区域访问公有云接口可能受限(String), 7(Integer), 1941503698669760514(Long), 2025-07-24 15:56:12.555(Timestamp), LLM_DifyLLM(String)
+2025-07-24 15:56:12.563 [http-nio-8002-exec-30] DEBUG x.modules.model.dao.ModelConfigDao.updateById - <==    Updates: 1
+2025-07-24 15:56:12.574 [http-nio-8002-exec-30] DEBUG xiaozhi.modules.agent.dao.AgentTemplateDao.update - ==>  Preparing: UPDATE ai_agent_template SET llm_model_id=? WHERE (sort >= ?)
+2025-07-24 15:56:12.579 [http-nio-8002-exec-30] DEBUG xiaozhi.modules.agent.dao.AgentTemplateDao.update - ==> Parameters: LLM_DifyLLM(String), 0(Integer)
+2025-07-24 15:56:12.584 [http-nio-8002-exec-30] DEBUG xiaozhi.modules.agent.dao.AgentTemplateDao.update - <==    Updates: 5
+2025-07-24 15:56:12.585 [http-nio-8002-exec-30] DEBUG xiaozhi.modules.sys.dao.SysParamsDao.selectList - ==>  Preparing: SELECT id,param_code,param_value,value_type,param_type,remark,updater,update_date,creator,create_date FROM sys_params WHERE (param_type = ?)
+2025-07-24 15:56:12.585 [http-nio-8002-exec-30] DEBUG xiaozhi.modules.sys.dao.SysParamsDao.selectList - ==> Parameters: 1(Integer)
+2025-07-24 15:56:12.587 [http-nio-8002-exec-30] DEBUG xiaozhi.modules.sys.dao.SysParamsDao.selectList - <==      Total: 33
+2025-07-24 15:56:12.593 [http-nio-8002-exec-30] DEBUG x.modules.agent.dao.AgentTemplateDao.selectList - ==>  Preparing: SELECT id,agent_code,agent_name,asr_model_id,vad_model_id,llm_model_id,vllm_model_id,tts_model_id,tts_voice_id,mem_model_id,intent_model_id,chat_history_conf,system_prompt,summary_memory,lang_code,language,sort,creator,created_at,updater,updated_at FROM ai_agent_template ORDER BY sort ASC LIMIT 1
+2025-07-24 15:56:12.593 [http-nio-8002-exec-30] DEBUG x.modules.agent.dao.AgentTemplateDao.selectList - ==> Parameters: 
+2025-07-24 15:56:12.593 [http-nio-8002-exec-30] DEBUG x.modules.agent.dao.AgentTemplateDao.selectList - <==      Total: 1
+2025-07-24 15:56:12.593 [http-nio-8002-exec-30] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==>  Preparing: SELECT id,model_type,model_code,model_name,is_default,is_enabled,config_json,doc_link,remark,sort,updater,update_date,creator,create_date FROM ai_model_config WHERE id=?
+2025-07-24 15:56:12.597 [http-nio-8002-exec-30] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==> Parameters: VAD_SileroVAD(String)
+2025-07-24 15:56:12.598 [http-nio-8002-exec-30] DEBUG x.modules.model.dao.ModelConfigDao.selectById - <==      Total: 1
+2025-07-24 15:56:12.599 [http-nio-8002-exec-30] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==>  Preparing: SELECT id,model_type,model_code,model_name,is_default,is_enabled,config_json,doc_link,remark,sort,updater,update_date,creator,create_date FROM ai_model_config WHERE id=?
+2025-07-24 15:56:12.599 [http-nio-8002-exec-30] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==> Parameters: ASR_FunASR(String)
+2025-07-24 15:56:12.604 [http-nio-8002-exec-30] DEBUG x.modules.model.dao.ModelConfigDao.selectById - <==      Total: 1
+2025-07-24 15:56:13.192 [http-nio-8002-exec-1] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 15:56:13.193 [http-nio-8002-exec-1] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 15:56:13.195 [http-nio-8002-exec-1] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 15:56:13.196 [http-nio-8002-exec-1] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 15:56:13.196 [http-nio-8002-exec-1] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 15:56:13.201 [http-nio-8002-exec-1] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 15:56:13.215 [http-nio-8002-exec-1] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==>  Preparing: SELECT COUNT(*) AS total FROM ai_model_config WHERE (model_type = ?)
+2025-07-24 15:56:13.217 [http-nio-8002-exec-1] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - ==> Parameters: llm(String)
+2025-07-24 15:56:13.219 [http-nio-8002-exec-1] DEBUG x.m.model.dao.ModelConfigDao.selectList_mpCount - <==      Total: 1
+2025-07-24 15:56:13.223 [http-nio-8002-exec-1] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==>  Preparing: SELECT id, model_type, model_code, model_name, is_default, is_enabled, config_json, doc_link, remark, sort, updater, update_date, creator, create_date FROM ai_model_config WHERE (model_type = ?) ORDER BY sort ASC LIMIT ?
+2025-07-24 15:56:13.224 [http-nio-8002-exec-1] DEBUG x.modules.model.dao.ModelConfigDao.selectList - ==> Parameters: llm(String), 10(Long)
+2025-07-24 15:56:13.233 [http-nio-8002-exec-1] DEBUG x.modules.model.dao.ModelConfigDao.selectList - <==      Total: 10
+2025-07-24 15:56:36.736 [http-nio-8002-exec-7] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 15:56:36.737 [http-nio-8002-exec-7] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 15:56:36.739 [http-nio-8002-exec-7] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 15:56:36.740 [http-nio-8002-exec-7] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 15:56:36.741 [http-nio-8002-exec-7] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 15:56:36.742 [http-nio-8002-exec-7] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 15:56:36.746 [http-nio-8002-exec-7] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==>  Preparing: SELECT id,model_type,model_code,model_name,is_default,is_enabled,config_json,doc_link,remark,sort,updater,update_date,creator,create_date FROM ai_model_config WHERE id=?
+2025-07-24 15:56:36.746 [http-nio-8002-exec-7] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==> Parameters: LLM_ChatGLMLLM(String)
+2025-07-24 15:56:36.749 [http-nio-8002-exec-7] DEBUG x.modules.model.dao.ModelConfigDao.selectById - <==      Total: 1
+2025-07-24 15:56:42.530 [http-nio-8002-exec-6] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 15:56:42.531 [http-nio-8002-exec-6] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 15:56:42.533 [http-nio-8002-exec-6] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 15:56:42.536 [http-nio-8002-exec-6] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==>  Preparing: SELECT id,username,password,super_admin,status,updater,update_date,creator,create_date FROM sys_user WHERE id=?
+2025-07-24 15:56:42.537 [http-nio-8002-exec-6] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - ==> Parameters: 1941503698669760514(Long)
+2025-07-24 15:56:42.540 [http-nio-8002-exec-6] DEBUG xiaozhi.modules.sys.dao.SysUserDao.selectById - <==      Total: 1
+2025-07-24 15:56:42.544 [http-nio-8002-exec-6] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==>  Preparing: SELECT id,model_type,model_code,model_name,is_default,is_enabled,config_json,doc_link,remark,sort,updater,update_date,creator,create_date FROM ai_model_config WHERE id=?
+2025-07-24 15:56:42.545 [http-nio-8002-exec-6] DEBUG x.modules.model.dao.ModelConfigDao.selectById - ==> Parameters: LLM_DifyLLM(String)
+2025-07-24 15:56:42.549 [http-nio-8002-exec-6] DEBUG x.modules.model.dao.ModelConfigDao.selectById - <==      Total: 1
+2025-07-24 22:37:56.989 [http-nio-8002-exec-3] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 22:37:56.989 [http-nio-8002-exec-4] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==>  Preparing: select * from sys_user_token where token = ?
+2025-07-24 22:37:56.998 [http-nio-8002-exec-3] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 22:37:56.998 [http-nio-8002-exec-4] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - ==> Parameters: 40b4842ea4b5da67a90717b03f0186d7(String)
+2025-07-24 22:37:57.028 [http-nio-8002-exec-4] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
+2025-07-24 22:37:57.028 [http-nio-8002-exec-3] DEBUG x.modules.security.dao.SysUserTokenDao.getByToken - <==      Total: 1
